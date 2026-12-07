@@ -568,8 +568,8 @@ export const newArticles: NewArticle[] = [
   },
   {
     slug: "how-to-calculate-tip",
-    title: "How to Calculate a Tip (Including In Your Head)",
-    description: "Calculate any tip with one formula, a worked example, the 10% method for working tips out in your head, and how to split the tip and total fairly.",
+    title: "How To Calculate A Tip With A Free Calculator And Split",
+    description: "Use the free tip calculator to work out the tip, total and split, then learn the quick 10 percent method for 15, 18 and 20 percent tips in your head.",
     updated: "2026-11-25",
     intro: "A tip is just a percentage of a bill, but doing percentages at a table, under time pressure, is where people either overpay nervously or underpay accidentally. This guide gives you the one formula behind every tip, a fully worked example, the mental shortcut that handles 15%, 18% and 20% without a phone, and the clean way to split both the tip and the total between friends.",
     sections: [
