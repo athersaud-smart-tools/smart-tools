@@ -96,7 +96,7 @@ export const guideTitles: Record<string, string> = {
   "/blog/calculate-final-grade-needed": "Final Grade Calculator: How to Calculate Your Final Grade and the Score You Need",
   "/blog/how-to-calculate-weighted-grades": "How to Calculate Weighted Grades (Step by Step, With Examples)",
   "/blog/how-to-calculate-mortgage-payment": "How to Calculate a Mortgage Payment (Formula + Worked Example)",
-  "/blog/how-to-calculate-tip": "How to Calculate a Tip (Including In Your Head)",
+  "/blog/how-to-calculate-tip": "How To Calculate A Tip With A Free Calculator And Split",
   "/blog/how-many-days-between-two-dates": "How Many Days Between Two Dates? (And How to Count Them)",
   "/blog/how-to-calculate-percent-error": "How to Calculate Percent Error (Step by Step)",
   "/blog/calculate-gpa": "How to Calculate Your GPA: Grade Points, Credits, and Worked Examples",
