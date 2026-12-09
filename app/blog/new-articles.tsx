@@ -452,8 +452,9 @@ export const newArticles: NewArticle[] = [
   },
   {
     slug: "calculate-final-grade-needed",
-    title: "Final Grade Calculator: How to Calculate Your Final Grade and the Score You Need",
-    description: "Use a final grade calculator with the score-needed formula and weighted grades to plan for a final exam — worked examples included.",
+    title: "Final Grade Calculator And Score Needed Formula",
+    description: "Find the exact score you need on your final exam from your current grade, exam weight and target grade, with the formula and worked examples.",
+    updated: "2026-12-09",
     intro: "A final grade calculator answers two different questions. First, what is your grade so far when categories have different weights? Second, what score do you need on the remaining work to reach a target? The SmartEdgeTools Final Grade Calculator has a mode for each question, and this guide explains the maths behind both, so you can check the result against your syllabus.",
     sections: [
       { heading: "Weighted grade: combine categories by weight", paragraphs: [
@@ -480,6 +481,7 @@ export const newArticles: NewArticle[] = [
     table: { caption: "Worked final-grade examples", headers: ["Situation", "Calculation", "Result"], rows: [["88% at 40% and 92% at 60%", "(88 x 40 + 92 x 60) / 100", "90.4% weighted grade"], ["Current 82%, final 30%, target 85%", "(85 - 82 x 0.70) / 0.30", "92% needed on the final"], ["Current 75%, remaining 40%, target 80%", "(80 - 75 x 0.60) / 0.40", "87.5% needed"]] },
     takeaways: ["Weighted grade = sum(score x weight) / sum(weight).", "Required score = (target - current x (1 - remaining weight)) / remaining weight.", "Check weights against your syllabus and your school's rounding and dropped-score rules."],
     faq: [
+      { question: "What does grade weight mean?", answer: "Grade weight is the share of the course grade that a category or exam counts for. A final exam with a grade weight of 30% contributes 30% of the overall course grade." },
       { question: "What if my weights do not add to 100%?", answer: "The tool normalises across the categories you entered, so the result is the weighted average of those categories. For a full course grade, enter all categories so the weights add to 100%." },
       { question: "What does a required score above 100% mean?", answer: "It means the target cannot be reached with the current grade and remaining weight you entered. Lower the target, or check whether the inputs match your syllabus." },
       { question: "Does the calculator know my letter grade?", answer: "No. It reports a percentage. Letter-grade boundaries differ by school and course, so check your syllabus for the boundary that applies to you." },
@@ -688,7 +690,7 @@ export const newArticles: NewArticle[] = [
       { question: "My scores are in points. Can I still weight them?", answer: "Yes — convert each category to a percentage first (points earned / points possible x 100), then apply the weights. Weighting raw points from categories with different totals gives a wrong answer." },
       { question: "Can a weighted grade be above 100%?", answer: "Only if a score above 100% is entered, which happens with extra credit. The maths allows it; whether your school counts it is a syllabus question." }
     ],
-    related: [{ href: "/final-grade-calculator", label: "Final Grade Calculator" }, { href: "/blog/calculate-final-grade-needed", label: "Final Grade Calculator: How to Calculate Your Final Grade and the Score You Need" }, { href: "/gpa-calculator", label: "GPA Calculator" }]
+    related: [{ href: "/final-grade-calculator", label: "Final Grade Calculator" }, { href: "/blog/calculate-final-grade-needed", label: "Final Grade Calculator And Score Needed Formula" }, { href: "/gpa-calculator", label: "GPA Calculator" }]
   },
   {
     slug: "generate-random-numbers",

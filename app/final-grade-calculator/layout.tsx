@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
-const title = "Final Grade & Weighted Grade Calculator";
-const description = "Calculate a weighted course grade or find the exam score needed to reach your target. Free final grade calculator with clear formulas and instant results.";
+const title = "Final Grade Calculator For Weighted Grades";
+const description = "Enter category scores and weights, or your current grade, final exam weight and target grade to see the exact score you need. Runs in your browser.";
 const canonical = "/final-grade-calculator";
 
 export const metadata: Metadata = {
