@@ -47,7 +47,8 @@ export async function generateMetadata({
   const { from, to } = data;
   const title = titleOf(data.pair, from.name, to.name, from.symbol, to.symbol);
   const oneResult = formatNumber(convertValue(category, from.id, to.id, 1));
-  const description = `Convert ${from.plural.toLowerCase()} to ${to.plural.toLowerCase()} instantly. 1 ${from.symbol} = ${oneResult} ${to.symbol}. Formula, conversion table, worked examples and FAQs.`;
+  const exampleResult = formatNumber(convertValue(category, from.id, to.id, data.pair.example));
+  const description = `Convert ${from.plural.toLowerCase()} to ${to.plural.toLowerCase()} instantly. 1 ${from.symbol} = ${oneResult} ${to.symbol}, so ${formatNumber(data.pair.example)} ${from.symbol} = ${exampleResult} ${to.symbol}. Formula and table included.`;
   const canonical = pairPath(data.pair);
   return {
     title,
@@ -76,7 +77,7 @@ export default async function PairPage({
     (p) => p.category === pair.category && p.from === pair.to && p.to === pair.from
   );
   const related = relatedPairs(pair);
-  const quickValues = pair.values.slice(0, 6);
+  const quickValues = [...new Set([pair.example, ...pair.values])].slice(0, 6).sort((a, b) => a - b);
   const oneResult = convertValue(categoryId, from.id, to.id, 1);
 
   const faqs = [

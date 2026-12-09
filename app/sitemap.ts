@@ -123,9 +123,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 2026-11-25: new Mark Calculator tool (GSC keyword gap: "mark calculator" cluster, ~30 impressions at positions 16–42, no page targeted "marks"); percentage-increase article gained the "percent improvement" phrasing people search for; Tip Calculator embedded in the tip guide (776 impressions at position 9.26, 0 clicks — competitors embed the tool in the guide).
   const updatedNov25 = new Set(["/mark-calculator", "/blog/percentage-increase-decrease", "/blog/how-to-calculate-tip"]);
 
+  // 2026-12-09: click improvement batch for final grade pages and percentage calculator internal links.
+  const updatedDec9 = new Set(["/blog/calculate-final-grade-needed", "/final-grade-calculator", "/percentage-calculator"]);
+
   const base = routes.map(({ path, changeFrequency, priority }) => ({
     url: `${siteUrl}${path}`,
-    lastModified: new Date(updatedNov25.has(path) ? "2026-11-25" : updatedNov22.has(path) ? "2026-11-22" : updatedNov15.has(path) ? "2026-11-15" : updatedNov6.has(path) ? "2026-11-06" : updatedPaths.has(path) ? "2026-11-03" : "2026-11-01"),
+    lastModified: new Date(updatedDec9.has(path) ? "2026-12-09" : updatedNov25.has(path) ? "2026-11-25" : updatedNov22.has(path) ? "2026-11-22" : updatedNov15.has(path) ? "2026-11-15" : updatedNov6.has(path) ? "2026-11-06" : updatedPaths.has(path) ? "2026-11-03" : "2026-11-01"),
     changeFrequency,
     priority,
   }));
@@ -144,7 +147,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...conversionPairs.map((p) => ({
       url: `${siteUrl}${pairPath(p)}`,
       // 2026-11-22: ounces-to-grams and fluid-ounces-to-ml tables gained the exact values GSC shows people searching for (10 oz, 14 oz, 3.3 fl oz).
-      lastModified: new Date(p.slug === "ounces-to-grams" || p.slug === "grams-to-kg" || p.slug === "inches-to-cm" ? "2026-11-30" : p.slug === "fluid-ounces-to-liters" ? "2026-11-25" : p.slug === "fluid-ounces-to-ml" ? "2026-11-22" : "2026-11-08"),
+      lastModified: new Date(p.slug === "yards-to-meters" || p.slug === "fluid-ounces-to-ml" || p.slug === "inches-to-cm" ? "2026-12-09" : p.slug === "ounces-to-grams" || p.slug === "grams-to-kg" ? "2026-11-30" : p.slug === "fluid-ounces-to-liters" ? "2026-11-25" : p.slug === "fluid-ounces-to-ml" ? "2026-11-22" : "2026-11-08"),
       changeFrequency: "monthly" as const,
       priority: 0.7,
     })),
