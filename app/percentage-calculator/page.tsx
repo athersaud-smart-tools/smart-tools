@@ -3,6 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import ToolGuide from "@/app/components/ToolGuide";
+import ToolExtras from "@/app/components/ToolExtras";
 
 export default function PercentageCalculator() {
   const [mode, setMode] = useState(0);
@@ -111,6 +112,7 @@ export default function PercentageCalculator() {
         </div>
       </div>
       <ToolGuide guide="percentage" />
+      <ToolExtras href="/percentage-calculator" />
 
     </main>
   );
