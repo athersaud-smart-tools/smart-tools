@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
-const title = "Unit Converter — Length & Weight";
-const description = "Convert common units including length, weight, and temperature quickly with the free SmartEdgeTools unit converter.";
+const title = "Unit Converter for Length, Weight and Volume";
+const description = "Convert length, weight, temperature, speed, area and volume with worked examples, conversion tables and clear unit notes.";
 const canonical = "/unit-converter";
 
 export const metadata: Metadata = {

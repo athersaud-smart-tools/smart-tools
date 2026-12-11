@@ -20,7 +20,7 @@ export default function ArticlePage() {
             Browser tools are convenient for focused jobs, but convenience is only one part of the decision.
             Privacy, reliability, device support, and the type of data involved also matter.
           </p>
-          <p className="mt-3 text-sm text-gray-500">By Ather Saud · Updated on November 1, 2026</p>
+          <p className="mt-3 text-sm text-gray-500">By Ather Saud · Updated on December 11, 2026</p>
         </header>
 
         <div className="mt-10 space-y-7 leading-8">
@@ -68,13 +68,13 @@ export default function ArticlePage() {
               <tbody>
                 <tr className="border-b border-gray-200"><td className="px-3 py-3">PDF merge</td><td className="px-3 py-3">In the browser with the selected file bytes</td><td className="px-3 py-3">Large files use device memory; document-level features may not transfer</td></tr>
                 <tr className="border-b border-gray-200"><td className="px-3 py-3">Image resize and compression</td><td className="px-3 py-3">In the browser using a canvas</td><td className="px-3 py-3">Resizing exports PNG; compression exports WebP for PNG input and JPEG for other image types</td></tr>
-                <tr className="border-b border-gray-200"><td className="px-3 py-3">AI Text Improver</td><td className="px-3 py-3">Text is sent to the site API, OpenRouter, and an available model</td><td className="px-3 py-3">Do not submit confidential text; verify every change</td></tr>
+                <tr className="border-b border-gray-200"><td className="px-3 py-3">AI Text Improver</td><td className="px-3 py-3">Text is sent to an external AI service</td><td className="px-3 py-3">Do not submit confidential text; verify every change</td></tr>
                 <tr><td className="px-3 py-3">Currency Converter</td><td className="px-3 py-3">Rate requests go to third-party providers</td><td className="px-3 py-3">Provider rates can lag and may differ from the rate you pay</td></tr>
               </tbody>
             </table>
           </div>
           <p className="text-sm text-gray-600">
-            These details describe the current tool code. Review the <a href="/privacy-policy" className="text-blue-600 hover:underline">Privacy Policy</a> for site analytics and advertising, which are separate from each tool&apos;s main operation.
+            These details describe how each tool handles information. Review the <a href="/privacy-policy" className="text-blue-600 hover:underline">Privacy Policy</a> for site analytics and advertising, which are separate from each tool&apos;s main operation.
           </p>
 
           <h2 className="text-2xl font-semibold text-gray-900">5. Focused tools can be easier to learn</h2>
@@ -82,6 +82,21 @@ export default function ArticlePage() {
             A full desktop application may offer hundreds of features when you only need one. A focused
             browser utility can reduce the number of decisions on screen. For example, an <Link href="/image/resize" className="text-blue-600 hover:underline">image resizer</Link>
             can be a better fit for changing dimensions than opening a complete image-editing suite.
+          </p>
+
+          <h2 className="text-2xl font-semibold text-gray-900">A practical privacy test</h2>
+          <p>
+            Before using a browser tool with a real file, try a harmless sample first. Resize a
+            copied image, merge two sample PDF pages, count a paragraph you wrote for the test, and
+            convert a public amount of currency. The first three tasks should work from the file or
+            text in your browser. Currency conversion is different because the page must ask an
+            outside provider for a current rate. The AI Text Improver is also different because the
+            text must leave the browser to be rewritten.
+          </p>
+          <p>
+            This simple test is more useful than a general claim that browser tools are private. It
+            shows which tasks stay local, which tasks need an outside service, and where you should
+            use sample data instead of personal or confidential material.
           </p>
 
           <h2 className="text-2xl font-semibold text-gray-900">When a browser tool is not the best choice</h2>

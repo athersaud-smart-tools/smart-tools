@@ -896,11 +896,12 @@ export const newArticles: NewArticle[] = [
     slug: "improve-text-ai-safely",
     title: "How to Improve Text With AI Without Losing Meaning",
     description: "Use the AI Text Improver for clearer, professional text, check every change, and keep sensitive text out.",
+    updated: "2026-12-11",
     intro: "The SmartEdgeTools AI Text Improver rewrites text in a professional and clear way, keeping the intended meaning and without adding facts. It is useful for emails, updates, and drafts that need to sound clearer, but a rewrite can still change emphasis or drop a qualification. This guide explains how to use it well, what its limits are, and what not to submit.",
     sections: [
       { heading: "What the tool does", paragraphs: [
-        "Enter text up to 8,000 characters, and the tool sends it to the site's rewrite endpoint, which forwards it to OpenRouter and an available language model using the openrouter/auto model. The instruction is fixed: rewrite in a professional and clear way, keep the intended meaning, do not add facts, and return only the rewritten text. There are no tone controls in the current tool.",
-        "The endpoint limits requests to 5 per minute per IP address, with a 60-second retry wait after that limit, and times out after 25 seconds. If you see a rate-limit or unavailable message, wait and try again, or split a long text into smaller sections under 8,000 characters."
+        "Enter text up to 8,000 characters, and the tool sends it to an external AI service. The instruction is fixed: rewrite in a professional and clear way, keep the intended meaning, do not add facts, and return only the rewritten text. There are no tone controls in the current tool.",
+        "Repeated requests may be paused for a short time to prevent misuse. If you see a wait or unavailable message, pause before trying again, or split a long text into smaller sections under 8,000 characters."
       ]},
       { heading: "Write good input, then check the output", paragraphs: [
         "Short passages with a clear audience are easier to review. Include only details that should remain, and keep numbers, dates, names, and conditions exact in the input, because a rewrite can round a number, soften a condition, or drop a caveat without making the text obviously wrong. After you get the result, compare it line by line with your source, restore any missing facts, and check tone: professional and clear is not the same as formal, friendly, or legally precise.",
@@ -912,16 +913,16 @@ export const newArticles: NewArticle[] = [
       ]},
       { heading: "When AI rewriting is not the right tool", paragraphs: [
         "Use the AI improver for clarity, not for research, calculation, or fact-checking. It does not browse the web, does not verify a claim, and is instructed not to add facts, but it can still misread an ambiguous sentence. For a factual answer, use a calculator, a converter, or a trusted source, and for a creative draft, use the rewrite as a starting point that you edit in your own voice.",
-        "If the tool is temporarily unavailable, the page shows an unavailable message. That can happen when the AI service key is not configured on the server or when the service fails; it does not mean your text was saved. Try again later, or edit the text manually in the meantime."
+        "If the tool is temporarily unavailable, the page shows a clear unavailable message. It does not mean your text was saved. Try again later, or edit the text manually in the meantime."
       ]}
     ],
     table: { caption: "AI rewrite: good and risky uses", headers: ["Use", "Good for AI rewrite", "Needs human review"], rows: [["Email or update", "Clearer wording, same facts", "Dates, amounts, and commitments"], ["Draft description", "Shorter, more professional text", "Claims about a product or service"], ["Sensitive or legal text", "No, do not submit it", "Yes, use a qualified human"]] },
     takeaways: ["The tool rewrites up to 8,000 characters in a professional, clear style, without adding facts.", "Compare the output with the source and restore any dropped qualifications.", "Never submit passwords, personal records, or confidential material to an external AI service."],
     faq: [
       { question: "How long can my text be?", answer: "Up to 8,000 characters. For longer content, rewrite it in smaller sections." },
-      { question: "Why did I get a too-many-requests message?", answer: "The endpoint allows 5 rewrite requests per minute per IP address. Wait a minute and try again." },
+      { question: "Why did I get a too many requests message?", answer: "Repeated requests may be paused briefly to prevent misuse. Wait a minute and try again." },
       { question: "Does the improver add facts?", answer: "It is instructed not to add facts, but it can still misread a sentence or drop a qualification, so check the output against your source." },
-      { question: "Is my text sent to an external service?", answer: "Yes. The tool forwards your text to OpenRouter and an available language model, so do not submit sensitive information." }
+      { question: "Is my text sent to an external service?", answer: "Yes. The tool sends your text to an external AI service, so do not submit sensitive information." }
     ],
     related: [{ href: "/ai-rewrite", label: "AI Text Improver" }, { href: "/word-counter", label: "Word Counter" }, { href: "/text-case", label: "Case Converter" }]
   },

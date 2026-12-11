@@ -84,8 +84,7 @@ export default function AboutPage() {
             <p className="leading-7">
               Some tools rely on outside services. The Currency Converter requests exchange-rate data
               from its available exchange-rate APIs, then uses the returned rate to estimate a conversion.
-              The AI Text Improver sends text submitted to the tool through the site’s rewrite endpoint to
-              OpenRouter and an available language model. Its output can change meaning, so it should be
+              The AI Text Improver sends text submitted to the tool to an external AI service. Its output can change meaning, so it should be
               reviewed against the original before use. The privacy policy describes these data flows in
               more detail.
             </p>
