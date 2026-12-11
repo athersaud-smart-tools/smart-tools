@@ -31,8 +31,8 @@ export const metadata: Metadata = {
     "Use free online calculators, converters, generators, text tools, image tools, PDF tools, and productivity utilities. Fast, simple, and no signup required.",
   applicationName: "SmartEdgeTools",
   generator: "Next.js",
-  authors: [{ name: "SmartEdgeTools" }],
-  creator: "SmartEdgeTools",
+  authors: [{ name: "Ather Saud", url: `${siteUrl}/about` }],
+  creator: "Ather Saud",
   publisher: "SmartEdgeTools",
   openGraph: {
     type: "website",
@@ -95,6 +95,7 @@ const structuredData = {
       "@id": `${siteUrl}/#organization`,
       name: "SmartEdgeTools",
       url: siteUrl,
+      founder: { "@type": "Person", name: "Ather Saud", url: `${siteUrl}/about` },
     },
   ],
 };

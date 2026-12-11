@@ -126,9 +126,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 2026-12-09: click improvement batch for final grade pages and percentage calculator internal links.
   const updatedDec9 = new Set(["/blog/calculate-final-grade-needed", "/final-grade-calculator", "/percentage-calculator"]);
 
+  // 2026-12-11: AdSense audit fixes for unit categories, public wording, article metadata and two guides.
+  const updatedDec11 = new Set(["/unit-converter", "/ai-rewrite", "/about", "/privacy-policy", "/blog/how-online-calculators-save-time", "/blog/why-browser-tools-are-growing", "/blog/improve-text-ai-safely"]);
+
   const base = routes.map(({ path, changeFrequency, priority }) => ({
     url: `${siteUrl}${path}`,
-    lastModified: new Date(updatedDec9.has(path) ? "2026-12-09" : updatedNov25.has(path) ? "2026-11-25" : updatedNov22.has(path) ? "2026-11-22" : updatedNov15.has(path) ? "2026-11-15" : updatedNov6.has(path) ? "2026-11-06" : updatedPaths.has(path) ? "2026-11-03" : "2026-11-01"),
+    lastModified: new Date(updatedDec11.has(path) ? "2026-12-11" : updatedDec9.has(path) ? "2026-12-09" : updatedNov25.has(path) ? "2026-11-25" : updatedNov22.has(path) ? "2026-11-22" : updatedNov15.has(path) ? "2026-11-15" : updatedNov6.has(path) ? "2026-11-06" : updatedPaths.has(path) ? "2026-11-03" : "2026-11-01"),
     changeFrequency,
     priority,
   }));

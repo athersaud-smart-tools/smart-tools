@@ -20,7 +20,7 @@ export default function ArticlePage() {
             Calculators are most valuable when they remove repetitive arithmetic while still showing the
             user enough context to understand the result.
           </p>
-          <p className="mt-3 text-sm text-gray-500">By Ather Saud · Updated on November 1, 2026</p>
+          <p className="mt-3 text-sm text-gray-500">By Ather Saud · Updated on December 11, 2026</p>
         </header>
 
         <div className="mt-10 space-y-7 leading-8">
@@ -104,6 +104,21 @@ export default function ArticlePage() {
             paid over the full term. A lower monthly payment does not automatically mean a cheaper loan:
             a longer term can reduce each payment while increasing the total interest. Compare like-for-like
             terms and check lender fees and conditions before making a decision.
+          </p>
+
+          <h2 className="text-2xl font-semibold text-gray-900">A small test you can repeat</h2>
+          <p>
+            Try the same four checks by hand and then with a calculator. A 15% discount on 240 saves
+            36 and leaves 204 before tax. A change from 80 to 100 is a 25% increase. Five kilometres
+            is 5,000 metres. A person born on January 1, 2000 was 26 years and 10 months old on
+            November 1, 2026. The value is not only speed. The calculator keeps the operation,
+            units and rounding consistent when you change one input and repeat the task.
+          </p>
+          <p>
+            The test also shows the limit. A calculator cannot tell you whether the discount applies
+            before tax, whether a loan includes fees, whether a recipe means a US cup or a metric
+            cup, or whether an official form counts age from a different cutoff time. Those choices
+            still need human judgement.
           </p>
 
           <h2 className="text-2xl font-semibold text-gray-900">A simple way to use calculators responsibly</h2>

@@ -124,8 +124,8 @@ export default function PrivacyPolicyPage() {
           <section className="space-y-4">
             <h2 className="text-2xl font-semibold text-gray-900">Affiliate links</h2>
             <p className="leading-7">
-              SmartEdgeTools participates in affiliate programs, including the Amazon Services LLC
-              Associates Program. Some links on this site may be affiliate links: if you buy a product
+              SmartEdgeTools may participate in affiliate programs, including the Amazon Services LLC
+              Associates Program. If a page contains an affiliate link and you buy a product
               or sign up for a service through one of them, SmartEdgeTools may earn a commission at no
               extra cost to you. As an Amazon Associate, SmartEdgeTools earns from qualifying purchases.
             </p>
