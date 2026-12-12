@@ -18,12 +18,13 @@ export const newArticles: NewArticle[] = [
   {
     slug: "calculate-monthly-loan-payments",
     title: "How to Calculate Monthly Loan Payments (With Worked Examples)",
+    updated: "2026-12-12",
     description: "Learn the fixed-payment loan formula, follow two worked examples, and compare estimates with the lender’s full terms.",
     intro: "A monthly payment estimate helps you compare loan scenarios before you apply. It depends on the amount borrowed, the annual interest rate, and the number of monthly payments. This guide walks through the calculation, shows two examples, and explains what a basic calculator leaves out. The result is a planning estimate; it is not a lender quote or a recommendation to borrow.",
     sections: [
       { heading: "The fixed-payment formula", paragraphs: [
         "For a fixed-rate loan with equal monthly payments, the standard amortizing-payment formula is M = P × r × (1 + r)^n ÷ ((1 + r)^n − 1). Here, M is the monthly payment, P is the principal, r is the monthly interest rate as a decimal, and n is the total number of monthly payments. The formula spreads principal and interest across the term so the balance is scheduled to reach zero after the last payment.",
-        "To convert an annual percentage rate into the calculator’s monthly rate, divide the percentage by 100 and then divide by 12. For example, 5.5% becomes 0.055 ÷ 12, or approximately 0.0045833 per month. Convert a term stated in years into payments by multiplying it by 12. If the rate is zero, the formula simplifies to principal divided by the number of payments."
+        "To convert the nominal annual rate used by this calculator into a monthly rate, divide the percentage by 100 and then divide by 12. For example, 5.5% becomes 0.055 ÷ 12, or approximately 0.0045833 per month. Convert a term stated in years into payments by multiplying it by 12. If the rate is zero, the formula simplifies to principal divided by the number of payments."
       ]},
       { heading: "Worked examples", paragraphs: [
         "Example one: borrow $10,000 at 5.5% annually for five years. The term is 60 monthly payments and the monthly rate is 0.055 ÷ 12. Substituting those values gives an estimated payment of $191.01. Multiplying the unrounded payment by 60 gives a total of $11,460.70, or about $1,460.70 in interest. The displayed monthly amount is rounded to cents, so multiplying the rounded display may differ by a few cents.",
@@ -35,7 +36,7 @@ export const newArticles: NewArticle[] = [
       ]},
       { heading: "Common mistakes and things to check", paragraphs: [
         "Enter 5.5 for a rate of 5.5%, not 0.055. Enter the loan term in years, not months. Make sure the principal and any comparison totals use the same currency and unit. The page rounds a fractional year to a whole number of monthly payments, so a term such as 2.5 years becomes 30 payments.",
-        "The estimate assumes a fixed nominal annual rate divided into monthly periods and equal payments on a fully amortizing balance. It does not add taxes, insurance, origination charges, late fees, or payment-date adjustments. It also does not model a variable rate. Check whether the lender describes an annual percentage rate, a nominal interest rate, or another figure, because the number entered must match the calculator’s simple annual-rate assumption."
+        "The estimate assumes a fixed nominal annual rate divided into monthly periods and equal payments on a fully amortizing balance. It does not add taxes, insurance, origination charges, late fees, or payment-date adjustments. It also does not model a variable rate. Check whether the lender describes an annual percentage rate, a nominal interest rate, or another figure. APR can include some borrowing costs, so it may not match the nominal rate this calculator expects."
       ]},
       { heading: "A repeatable way to check an estimate", paragraphs: [
         "First, write down the principal, annual rate, and number of years from the offer. Next, calculate the expected number of monthly payments and confirm the rate conversion. Run the same calculation in the Loan Calculator, then compare its monthly payment and total with the lender’s schedule. If the values disagree, check rounding, fees, a different compounding convention, or an irregular payment date before assuming either figure is wrong.",
@@ -98,7 +99,8 @@ export const newArticles: NewArticle[] = [
   },
   {
     slug: "compress-image-under-100-kb",
-    title: "How to Compress an Image to Under 100 KB Without Losing Quality",
+    title: "How to Compress an Image to Under 100 KB and Check Quality",
+    updated: "2026-12-12",
     description: "Reduce an image file carefully, understand what quality settings can and cannot do, and check the actual result against a 100 KB limit.",
     intro: "A file-size limit such as 100 KB can be confusing because changing a quality slider does not guarantee a particular output size. The result depends on the image content, dimensions, format, and browser encoder. This guide gives you a practical sequence for reaching a target while checking visual quality, and explains what the SmartEdgeTools compressor actually exports.",
     sections: [
@@ -222,7 +224,7 @@ export const newArticles: NewArticle[] = [
     intro: "Body Mass Index, or BMI, is a calculation that relates weight to height. A calculator can apply the formula quickly, but the result is only one number derived from those two inputs. This guide shows the metric and imperial methods, explains the category labels used by the tool, and makes clear what the calculation cannot determine about an individual.",
     sections: [
       { heading: "The BMI formulas", paragraphs: [
-        "In metric units, BMI = weight in kilograms ÷ height in metres squared. Convert centimetres to metres first, then multiply the height by itself. For imperial input, the SmartEdgeTools calculator uses BMI = 703 × weight in pounds ÷ height in inches squared. Both formulas produce a numeric index, which the page rounds to one decimal place.",
+        "In metric units, BMI = weight in kilograms ÷ height in meters squared. Convert centimeters to meters first, then multiply the height by itself. For imperial input, the SmartEdgeTools calculator uses BMI = 703 × weight in pounds ÷ height in inches squared. Both formulas produce a numeric index, which the page rounds to one decimal place.",
         "The page labels the result with one of four ranges shown in its interface: below 18.5, 18.5 to 24.9, 25 to 29.9, and 30 or higher. These are the labels applied by the calculator. A category is not a diagnosis and does not incorporate medical history or other personal information."
       ]},
       { heading: "Worked examples", paragraphs: [
@@ -235,7 +237,7 @@ export const newArticles: NewArticle[] = [
         "The category bands shown on the page are a way to label a numeric range in the interface. They should not be read as personalized guidance. If you have questions about your weight, growth, symptoms, or health risks, discuss them with a qualified clinician who can consider your circumstances."
       ]},
       { heading: "Common mistakes and things to check", paragraphs: [
-        "Use the correct mode and units. Metric mode expects kilograms and centimetres; imperial mode expects pounds and inches. Do not enter height in metres into a field labeled centimetres. Make sure weight and height have not been swapped, then check the arithmetic using the squared height in the denominator.",
+        "Use the correct mode and units. Metric mode expects kilograms and centimeters; imperial mode expects pounds and inches. Do not enter height in meters into a field labeled centimeters. Make sure weight and height have not been swapped, then check the arithmetic using the squared height in the denominator.",
         "The result is rounded to one decimal before its category label is selected. If another calculator shows more decimal places or a category near a boundary, the displayed labels may differ. The page’s output is not a medical assessment and should not be used to diagnose a condition or make treatment decisions."
       ]},
       { heading: "How to use the result carefully", paragraphs: [
@@ -250,7 +252,7 @@ export const newArticles: NewArticle[] = [
     table: { caption: "Formula examples using the calculator’s rounding", headers: ["Units", "Inputs", "BMI shown"], rows: [["Metric", "70 kg; 175 cm", "22.9"], ["Metric", "82.5 kg; 175 cm", "26.9"], ["Imperial", "154 lb; 69 in", "22.7"]] },
     takeaways: ["Use the correct metric or imperial inputs.", "The tool rounds the number to one decimal and applies its displayed ranges.", "BMI is a height-and-weight calculation, not a diagnosis."],
     faq: [
-      { question: "Why does the formula square height?", answer: "That is part of the BMI definition: weight is divided by height multiplied by itself, using metres for the metric formula." },
+      { question: "Why does the formula square height?", answer: "That is part of the BMI definition: weight is divided by height multiplied by itself, using meters for the metric formula." },
       { question: "Does a BMI category diagnose a health condition?", answer: "No. It is the label the interface applies to a numeric range. It does not account for individual medical context." },
       { question: "Why did switching units clear the values?", answer: "The tool clears both fields when the mode changes to prevent a number entered in one unit system from being reused under another." }
     ],
@@ -303,11 +305,11 @@ export const newArticles: NewArticle[] = [
     intro: "Unit conversion is easiest when you know which quantity you are converting and whether the scales use only a multiplier or also an offset. Length and weight conversions use scale factors. Temperature conversions need an additional adjustment because their zero points differ. This guide gives practical examples and a quick-reference table, then shows how to check a result before using it.",
     sections: [
       { heading: "Start with the quantity and unit", paragraphs: [
-        "Write the value with its unit before doing arithmetic. A measurement of 5 could mean metres, kilometres, pounds, or degrees, and those quantities cannot be treated as the same thing. Choose the matching category in the Unit Converter, enter the value, then select both the source and target units. Keep the unit beside the number throughout the calculation.",
+        "Write the value with its unit before doing arithmetic. A measurement of 5 could mean meters, kilometers, pounds, or degrees, and those quantities cannot be treated as the same thing. Choose the matching category in the Unit Converter, enter the value, then select both the source and target units. Keep the unit beside the number throughout the calculation.",
         "A conversion factor tells you how many base units correspond to one selected unit. To convert from one unit to another, multiply by the source factor and divide by the target factor. This gives a clear way to check common length, weight, speed, and area conversions. Temperature uses its own equations rather than a single factor."
       ]},
       { heading: "Length and weight examples", paragraphs: [
-        "For length, 5 kilometres × 1,000 metres per kilometre = 5,000 metres. To go from metres to kilometres, divide metres by 1,000. The direction of the factor matters: moving to a smaller unit produces a larger numeric count, while moving to a larger unit produces a smaller count for the same distance.",
+        "For length, 5 kilometers × 1,000 meters per kilometer = 5,000 meters. To go from meters to kilometers, divide meters by 1,000. The direction of the factor matters: moving to a smaller unit produces a larger numeric count, while moving to a larger unit produces a smaller count for the same distance.",
         "For weight, 2 kilograms converts to about 4.409245 pounds using the converter’s avoirdupois-pound factor. The familiar quick estimate of 2.2 pounds per kilogram gives about 4.4 pounds, which is close but less precise. Use the displayed unit name because there are different historical definitions of some units and the tool uses the factor attached to that label."
       ]},
       { heading: "Temperature needs an offset", paragraphs: [
@@ -316,15 +318,15 @@ export const newArticles: NewArticle[] = [
       ]},
       { heading: "Quick-reference values", paragraphs: [
         "The following values are useful for checking whether a result is in the right range. They are rounded for quick reference. The Unit Converter uses stored factors and displays more digits for many conversions, so small differences from this table can be caused by rounding in the table rather than by an incorrect calculation.",
-        "For an area conversion, square units need squared factors: one square kilometre contains one million square metres because 1,000 metres is squared. Speed also combines distance and time units. If a value is kilometres per hour, changing only the distance label without converting the hour part will not produce miles per hour."
+        "For an area conversion, square units need squared factors: one square kilometer contains one million square meters because 1,000 meters is squared. Speed also combines distance and time units. If a value is kilometers per hour, changing only the distance label without converting the hour part will not produce miles per hour."
       ]},
       { heading: "Common mistakes and a final check", paragraphs: [
-        "Check the category, source unit, and destination unit before copying the number. Do not use a length factor for area, or a multiplier-only method for temperature. Keep an eye on metric prefixes: centimetres and metres differ by 100, while millimetres and metres differ by 1,000. A result’s numeric size can become much larger when expressed in a smaller unit without the physical measurement changing.",
+        "Check the category, source unit, and destination unit before copying the number. Do not use a length factor for area, or a multiplier-only method for temperature. Keep an eye on metric prefixes: centimeters and meters differ by 100, while millimeters and meters differ by 1,000. A result’s numeric size can become much larger when expressed in a smaller unit without the physical measurement changing.",
         "The SmartEdgeTools converter supports length, weight, temperature, speed, and area. It does not include volume. Most non-temperature values are formatted to a precision of up to ten significant digits, while temperature displays four decimal places. For coursework, engineering, or laboratory tasks, follow the precision and significant-figure rules provided by the assignment or standard you are using."
       ]},
       { heading: "Use conversions in a calculation", paragraphs: [
-        "When a converted value is part of a larger problem, carry the unit through each step. For instance, if you need the distance traveled in 30 minutes at 60 kilometres per hour, first make the time consistent with the speed’s hour unit: 30 minutes is 0.5 hour, so the distance is 30 kilometres. Converting only the speed number while forgetting the time unit would produce a misleading answer.",
-        "For schoolwork, include the source value, conversion relationship, and final unit in your working. This helps catch an upside-down factor. If converting 5 kilometres to metres gives less than 5, the direction likely needs checking because a kilometre contains 1,000 metres. Estimation is a useful second check: the answer should be in a plausible range before you rely on the displayed digits."
+        "When a converted value is part of a larger problem, carry the unit through each step. For instance, if you need the distance traveled in 30 minutes at 60 kilometers per hour, first make the time consistent with the speed’s hour unit: 30 minutes is 0.5 hour, so the distance is 30 kilometers. Converting only the speed number while forgetting the time unit would produce a misleading answer.",
+        "For schoolwork, include the source value, conversion relationship, and final unit in your working. This helps catch an upside-down factor. If converting 5 kilometers to meters gives less than 5, the direction likely needs checking because a kilometer contains 1,000 meters. Estimation is a useful second check: the answer should be in a plausible range before you rely on the displayed digits."
       ]}
     ],
     table: { caption: "Rounded quick-reference conversions", headers: ["From", "To", "Approximate result"], rows: [["1 km", "m", "1,000 m"], ["2 kg", "lb", "4.409245 lb"], ["68°F", "°C", "20°C"], ["20°C", "K", "293.15 K"]] },
@@ -359,7 +361,7 @@ export const newArticles: NewArticle[] = [
         "Email deserves special care: anyone who controls your email can often reset passwords on other services. Give your email account a long, unique password and turn on its strongest available second factor."
       ]},
       { heading: "What not to do", paragraphs: [
-        "Avoid birthdays, pet names, school names, favourite teams, and simple sequences, even with substitutions such as replacing a letter with a similar-looking number. Avoid reusing a work password for a personal account, and avoid a password that is only a slight variation of an older one, such as adding 1 at the end. If you must remember a password without a manager, use a long passphrase made from several unrelated words and add numbers and symbols, and keep it unique to that account."
+        "Avoid birthdays, pet names, school names, favorite teams, and simple sequences, even with substitutions such as replacing a letter with a similar-looking number. Avoid reusing a work password for a personal account, and avoid a password that is only a slight variation of an older one, such as adding 1 at the end. If you must remember a password without a manager, use a long passphrase made from several unrelated words and add numbers and symbols, and keep it unique to that account."
       ]}
     ],
     table: { caption: "Stronger choices for common password habits", headers: ["Instead of", "Try", "Why it helps"], rows: [["A short familiar word with 123", "16+ random characters from several groups", "Length and unpredictability make guessing far harder"], ["The same password everywhere", "A unique password per account, stored in a manager", "One leak does not open other accounts"], ["Changing only the last digit", "A completely new random password", "Small variations are easy to predict"]] },
@@ -379,7 +381,7 @@ export const newArticles: NewArticle[] = [
     intro: "JSON is a text format for structured data used by APIs, configuration files, and web applications. A JSON value can be an object, an array, a string, a number, true, false, or null. Formatting makes that text easier to read, minifying makes it compact, and validating checks whether the text follows JSON rules at all. This guide explains all three, using the SmartEdgeTools JSON Formatter and Validator as the example tool.",
     sections: [
       { heading: "What valid JSON looks like", paragraphs: [
-        "An object uses curly brackets, with double-quoted keys, a colon, and values separated by commas, for example {\"name\":\"Mina\",\"items\":[1,2]}. An array uses square brackets. Strings must use double quotes, not single quotes. Numbers do not use quotes. True, false, and null are written in lower case.",
+        "An object uses curly brackets, with double-quoted keys, a colon, and values separated by commas, for example {\"name\":\"Mina\",\"items\":[1,2]}. An array uses square brackets. Strings must use double quotes, not single quotes. Numbers do not use quotes. True, false, and null are written in lowercase.",
         "Whitespace between tokens does not change the data. That is why the same JSON can be written on one long line or spread over many lines. Formatting only changes whitespace and indentation; it does not rename fields, reorder data in a meaningful way, or change values."
       ]},
       { heading: "Format, minify, and choose indentation", paragraphs: [
@@ -416,11 +418,11 @@ export const newArticles: NewArticle[] = [
   {
     slug: "typing-speed-test-improve-wpm",
     title: "How to Take a Typing Speed Test and Improve Your WPM",
-    description: "Understand how WPM and accuracy are calculated in a 30-second test, and practise in a way that improves both.",
-    intro: "A typing speed test measures how much text you can type correctly in a set time. The SmartEdgeTools test lasts 30 seconds and uses one fixed passage. This guide explains exactly how its WPM and accuracy are calculated, how to take the test fairly, and how to practise without building bad habits.",
+    description: "Understand how WPM and accuracy are calculated in a 30-second test, and practice in a way that improves both.",
+    intro: "A typing speed test measures how much text you can type correctly in a set time. The SmartEdgeTools test lasts 30 seconds and uses one fixed passage. This guide explains exactly how its WPM and accuracy are calculated, how to take the test fairly, and how to practice without building bad habits.",
     sections: [
       { heading: "How this test works", paragraphs: [
-        "Press Start Test, then type the passage shown on the page into the input box. The timer counts down from 30 seconds, and a progress bar shows how far through the passage your typing has reached. Characters you type correctly appear in green, and characters that do not match appear in the accent colour, so you can see mistakes as you go.",
+        "Press Start Test, then type the passage shown on the page into the input box. The timer counts down from 30 seconds, and a progress bar shows how far through the passage your typing has reached. Characters you type correctly appear in green, and characters that do not match appear in the accent color, so you can see mistakes as you go.",
         "The input is disabled until you press Start Test, and pressing Start Test again restarts the test with a fresh 30 seconds. The result appears when the timer reaches zero. The test does not save your result or compare it with other people; it reports only the result for that run."
       ]},
       { heading: "How WPM and accuracy are calculated here", paragraphs: [
@@ -431,22 +433,22 @@ export const newArticles: NewArticle[] = [
         "Scores depend on the passage, the duration, and whether you correct mistakes. A short, familiar passage, a longer test, or a test that allows backspacing and corrections will give a different result. That is why you should compare runs of the same test, with the same passage and the same 30 seconds, rather than comparing a result here directly with a result from a different website.",
         "Typing extra characters beyond the passage, or skipping ahead, also affects the score. Characters typed past the end of the sample have no matching sample character, so they are not counted as correct, and they lower accuracy because they increase the total typed count."
       ]},
-      { heading: "Practise accuracy first, then speed", paragraphs: [
-        "Speed built on errors is hard to use, because you spend time fixing mistakes. Practise at a pace where most characters are correct, even if that feels slow at first. Keep your hands relaxed, look at the passage rather than at your hands when you can, and aim for a steady rhythm instead of bursts followed by pauses.",
-        "Short, regular practice is more useful than one long session when you are tired. Take the 30-second test, note both WPM and accuracy, and practise the specific problem: if accuracy is low, slow down; if accuracy is high but WPM is low, increase pace gradually while keeping accuracy steady."
+      { heading: "Practice accuracy first, then speed", paragraphs: [
+        "Speed built on errors is hard to use, because you spend time fixing mistakes. Practice at a pace where most characters are correct, even if that feels slow at first. Keep your hands relaxed, look at the passage rather than at your hands when you can, and aim for a steady rhythm instead of bursts followed by pauses.",
+        "Short, regular practice is more useful than one long session when you are tired. Take the 30-second test, note both WPM and accuracy, and practice the specific problem: if accuracy is low, slow down; if accuracy is high but WPM is low, increase pace gradually while keeping accuracy steady."
       ]},
       { heading: "Common mistakes to avoid", paragraphs: [
-        "Do not rush the first words and then stall, and do not ignore the colour feedback. If many characters are marked wrong, stop, restart, and type more slowly. Do not memorise one passage and treat that score as your general typing speed; the skill that transfers is accurate, rhythmic typing on new text, not recall of one paragraph.",
-        "Also avoid practising only on a phone keyboard if you need to type on a computer keyboard, or only in short bursts if you need to type longer documents. Match practice to the keyboard and the task you actually need."
+        "Do not rush the first words and then stall, and do not ignore the color feedback. If many characters are marked wrong, stop, restart, and type more slowly. Do not memorize one passage and treat that score as your general typing speed; the skill that transfers is accurate, rhythmic typing on new text, not recall of one paragraph.",
+        "Also avoid practicing only on a phone keyboard if you need to type on a computer keyboard, or only in short bursts if you need to type longer documents. Match practice to the keyboard and the task you actually need."
       ]}
     ],
     table: { caption: "Worked typing examples for a 30-second test", headers: ["Correct characters", "Typed characters", "WPM", "Accuracy"], rows: [["150", "160", "60", "94%"], ["100", "110", "40", "91%"], ["200", "205", "80", "98%"]] },
-    takeaways: ["WPM here is correct characters ÷ 5 ÷ 0.5 minutes, for a 30-second test.", "Accuracy is correct characters ÷ typed characters × 100.", "Compare runs of the same test, practise accuracy first, then increase speed gradually."],
+    takeaways: ["WPM here is correct characters ÷ 5 ÷ 0.5 minutes, for a 30-second test.", "Accuracy is correct characters ÷ typed characters × 100.", "Compare runs of the same test, practice accuracy first, then increase speed gradually."],
     faq: [
       { question: "How long is the SmartEdgeTools typing test?", answer: "30 seconds. Press Start Test, type the passage, and the result appears when the timer reaches zero." },
       { question: "Does WPM count characters I typed incorrectly?", answer: "No. WPM uses correct characters only. Incorrect characters lower accuracy and do not add to WPM." },
       { question: "Why is my score different on another website?", answer: "Passages, durations, and rules for corrections differ between tests. Compare results only when the test conditions match." },
-      { question: "Should I practise speed or accuracy first?", answer: "Accuracy first. Once accuracy is steady, increase pace gradually and keep checking that accuracy does not fall sharply." }
+      { question: "Should I practice speed or accuracy first?", answer: "Accuracy first. Once accuracy is steady, increase pace gradually and keep checking that accuracy does not fall sharply." }
     ],
     related: [{ href: "/typing-test", label: "Typing Speed Test" }, { href: "/word-counter", label: "Word Counter" }, { href: "/stopwatch", label: "Stopwatch" }]
   },
@@ -455,7 +457,7 @@ export const newArticles: NewArticle[] = [
     title: "Final Grade Calculator And Score Needed Formula",
     description: "Find the exact score you need on your final exam from your current grade, exam weight and target grade, with the formula and worked examples.",
     updated: "2026-12-09",
-    intro: "A final grade calculator answers two different questions. First, what is your grade so far when categories have different weights? Second, what score do you need on the remaining work to reach a target? The SmartEdgeTools Final Grade Calculator has a mode for each question, and this guide explains the maths behind both, so you can check the result against your syllabus.",
+    intro: "A final grade calculator answers two different questions. First, what is your grade so far when categories have different weights? Second, what score do you need on the remaining work to reach a target? The SmartEdgeTools Final Grade Calculator has a mode for each question, and this guide explains the math behind both, so you can check the result against your syllabus.",
     sections: [
       { heading: "Weighted grade: combine categories by weight", paragraphs: [
         "A weighted grade multiplies each score by its weight, adds those products, and divides by the total weight: weighted grade = sum(score x weight) / sum(weight). Weights are usually percentages, but the tool normalises the result, so if the weights you enter add to less than 100%, the result is still the average across the categories you supplied.",
@@ -474,7 +476,7 @@ export const newArticles: NewArticle[] = [
         "To run that in the calculator, use Weighted grade mode with one row per semester or exam and the weights from your syllabus. If your school weights the semesters unequally — 45% and 55%, say — enter those weights; the method is identical. The full step-by-step method, including what to do when weights do not add to 100%, is covered in our guide to calculating weighted grades."
       ]},
       { heading: "Common mistakes", paragraphs: [
-        "The most common mistake is taking a simple average of scores and ignoring weights. Another is entering weights that do not match the syllabus, such as using 20% for homework when the syllabus says 10%. A third is treating a target as guaranteed: the calculator shows the maths, not a promise from your instructor.",
+        "The most common mistake is taking a simple average of scores and ignoring weights. Another is entering weights that do not match the syllabus, such as using 20% for homework when the syllabus says 10%. A third is treating a target as guaranteed: the calculator shows the math, not a promise from your instructor.",
         "Also check whether scores are percentages or points. The tool expects percentages from 0 to 100. If your gradebook uses points, convert each score to a percentage first, or use the same point scale consistently and check the result by hand."
       ]}
     ],
@@ -535,7 +537,7 @@ export const newArticles: NewArticle[] = [
     intro: "Counting days between two dates sounds trivial until the answer matters — a deadline, a countdown, a rental, a project plan — and two people counting the same span get answers that differ by one. This guide shows how the count works, works the examples by hand, and explains the one decision that causes almost every disagreement: whether the end date itself is counted.",
     sections: [
       { heading: "What the count means", paragraphs: [
-        "The standard count is the number of midnights you cross travelling from the start date to the end date — equivalently, the end date minus the start date. From 1 January to 2 January is 1 day, not 2: you have slept once. This is the count behind hotel nights, rental days, countdown timers and most deadlines, and it is what the SmartEdgeTools Days Between Dates calculator reports.",
+        "The standard count is the number of midnights you cross traveling from the start date to the end date — equivalently, the end date minus the start date. From 1 January to 2 January is 1 day, not 2: you have slept once. This is the count behind hotel nights, rental days, countdown timers and most deadlines, and it is what the SmartEdgeTools Days Between Dates calculator reports.",
         "Worked example: from 1 January 2026 to 15 March 2026. January contributes 31 days to reach 1 February, February 2026 contributes 28 days to reach 1 March, and 14 more days reach 15 March: 31 + 28 + 14 = 73 days. In other units that is 10 weeks and 3 days, or a calendar span of 2 months and 14 days — the calculator shows all three readings, because different questions want different units."
       ]},
       { heading: "How to count by hand", paragraphs: [
@@ -572,7 +574,7 @@ export const newArticles: NewArticle[] = [
     slug: "how-to-calculate-tip",
     title: "How To Calculate A Tip With A Free Calculator And Split",
     description: "Use the free tip calculator to work out the tip, total and split, then learn the quick 10 percent method for 15, 18 and 20 percent tips in your head.",
-    updated: "2026-11-25",
+    updated: "2026-12-12",
     intro: "A tip is just a percentage of a bill, but doing percentages at a table, under time pressure, is where people either overpay nervously or underpay accidentally. This guide gives you the one formula behind every tip, a fully worked example, the mental shortcut that handles 15%, 18% and 20% without a phone, and the clean way to split both the tip and the total between friends.",
     sections: [
       { heading: "The tip formula", paragraphs: [
@@ -580,12 +582,12 @@ export const newArticles: NewArticle[] = [
         "Worked example: an $86.40 restaurant bill with an 18% tip. The tip is 86.40 x 0.18 = $15.55, and the total is 86.40 + 15.55 = $101.95. If four people split it equally, each pays 101.95 / 4 = $25.49, of which $3.89 is their share of the tip. The calculator above runs exactly these steps — change the percentage, the bill, and the number of people and watch the numbers update."
       ]},
       { heading: "How to calculate a tip in your head", paragraphs: [
-        "Anchor on 10%, because 10% is just the decimal point moved one place left. On a $64 bill, 10% is $6.40. From there: 20% is double the 10% figure ($12.80). 15% is the 10% figure plus half of it ($6.40 + $3.20 = $9.60). 18% is the 20% figure minus a tenth of the bill's 10% twice over — or, more practically, 10% + 10% - 2%: $6.40 + $6.40 - $1.28 = $11.52. Most people simply use 15% or 20% in their head and leave the exact percentages to a calculator.",
+        "Anchor on 10%, because 10% is just the decimal point moved one place left. On a $64 bill, 10% is $6.40. From there: 20% is double the 10% figure ($12.80). 15% is the 10% figure plus half of it ($6.40 + $3.20 = $9.60). 18% is 10% + 10% − 2%: $6.40 + $6.40 − $1.28 = $11.52. Most people simply use 15% or 20% in their head and leave the exact percentages to a calculator.",
         "A second example on an uneven bill: $47.50. Ten percent is $4.75, so 20% is $9.50 and 15% is $4.75 + $2.38 = $7.13. Rounding the tip up to the next whole dollar is common and harmless — it is a tip, not a tax return — but rounding should be your choice, not a surprise."
       ]},
       { heading: "Splitting the bill and the tip", paragraphs: [
         "Split the total, not just the bill. If each person works out their own tip on their own share, the percentages come out the same only when everyone tips the same rate and the shares are equal. The reliable order is: add the tip to the bill first, then divide the total by the number of people. On a $120 bill with a 20% tip split between two people: tip $24, total $144, $72 each.",
-        "When the split is not equal — one person had the expensive main, another only a starter — split the bill by what each person ordered, then apply the same tip percentage to each share. The maths per person is identical to the formula above; only the bill amount changes."
+        "When the split is not equal — one person had the expensive main, another only a starter — split the bill by what each person ordered, then apply the same tip percentage to each share. The math per person is identical to the formula above; only the bill amount changes."
       ]},
       { heading: "Tip on the pre-tax or post-tax amount?", paragraphs: [
         "Custom differs. Many people tip on the pre-tax subtotal, reasoning that tax is not part of the service; others tip on the final total for simplicity. The difference is real but modest: on an $80 subtotal with 8% tax, the bill total is $86.40. An 18% tip on the subtotal is $14.40; on the total, $15.55 — a difference of $1.15. Either basis is defensible; what matters is choosing deliberately. A calculator applies the percentage to whatever amount you enter, so enter the subtotal if that is your basis.",
@@ -613,10 +615,10 @@ export const newArticles: NewArticle[] = [
     slug: "how-to-calculate-mortgage-payment",
     title: "How to Calculate a Mortgage Payment (Formula + Worked Example)",
     description: "The monthly mortgage payment formula, worked step by step: calculate a payment from the loan amount, rate and term, then add tax and insurance for the full cost.",
-    intro: "A mortgage payment is not the home price divided by the number of months — interest changes the maths, and the loan is only part of what leaves your account each month. This guide shows the standard payment formula, works a complete example on a $350,000 home, adds property tax and insurance to get the real monthly cost, and compares a 30-year term with a 15-year term on the same loan. Every figure is an estimate for planning; a lender's quote on your actual loan is the number that counts.",
+    intro: "A mortgage payment is not the home price divided by the number of months — interest changes the math, and the loan is only part of what leaves your account each month. This guide shows the standard payment formula, works a complete example on a $350,000 home, adds property tax and insurance to get the real monthly cost, and compares a 30-year term with a 15-year term on the same loan. Every figure is an estimate for planning; a lender's quote on your actual loan is the number that counts.",
     sections: [
       { heading: "Start with the loan amount, not the home price", paragraphs: [
-        "The formula works on the amount you borrow: the home price minus your down payment. A $350,000 home with $70,000 down means a $280,000 loan, and every calculation that follows uses $280,000. Using the full price instead of the loan amount is the most common mortgage maths mistake — it overstates the payment and the interest by exactly the down payment's share.",
+        "The formula works on the amount you borrow: the home price minus your down payment. A $350,000 home with $70,000 down means a $280,000 loan, and every calculation that follows uses $280,000. Using the full price instead of the loan amount is the most common mortgage math mistake — it overstates the payment and the interest by exactly the down payment's share.",
         "Your monthly bill is also more than the loan payment. Lenders usually collect property tax and homeowner's insurance alongside it (often into an escrow account), so the amount that leaves your account is principal + interest + tax + insurance. Calculate the loan payment first, then add the other two as monthly amounts: yearly tax divided by 12, yearly insurance divided by 12."
       ]},
       { heading: "The mortgage payment formula", paragraphs: [
@@ -647,7 +649,7 @@ export const newArticles: NewArticle[] = [
       { question: "Does a mortgage payment include property tax and insurance?", answer: "The loan payment itself is principal and interest. Most lenders add monthly shares of property tax and homeowner's insurance to the same bill through escrow, so the amount you actually pay each month is higher — $2,269.79 in the worked example, versus $1,769.79 for the loan alone." },
       { question: "Why is total interest so high on a 30-year mortgage?", answer: "Because the balance falls slowly: early payments are mostly interest, and interest is charged on the remaining balance every month for 360 months. On the example loan, total interest is $357,124.57 — more than the $280,000 borrowed." },
       { question: "Is a 15-year mortgage always better than a 30-year?", answer: "It costs much less in total interest ($159,038.11 versus $357,124.57 on the example loan) but the monthly payment is $669.31 higher. Which suits you depends on your monthly budget and other debts; compare both figures rather than assuming." },
-      { question: "Is this financial advice?", answer: "No. This guide explains the standard calculation and gives estimates for planning. For a decision about an actual mortgage, use a lender's full quote and, where appropriate, a qualified financial adviser." }
+      { question: "Is this financial advice?", answer: "No. This guide explains the standard calculation and gives estimates for planning. For a decision about an actual mortgage, use a lender's full quote and, where appropriate, a qualified financial advisor." }
     ],
     related: [{ href: "/mortgage-calculator", label: "Mortgage Calculator" }, { href: "/loan-calculator", label: "Loan Calculator" }, { href: "/blog/calculate-monthly-loan-payments", label: "How to Calculate Monthly Loan Payments" }]
   },
@@ -659,7 +661,7 @@ export const newArticles: NewArticle[] = [
     sections: [
       { heading: "Why a simple average gives the wrong answer", paragraphs: [
         "If homework counts for 10% of your course and tests count for 40%, a simple average treats them as equals: it pretends a homework score moves your grade as much as a test score four times its weight. Teachers weight categories because the categories are not equal — more important or more difficult work counts for more. A weighted grade respects those proportions, which is why it is the number on your syllabus and the number your gradebook shows.",
-        "The practical consequence: improving a heavily weighted category moves your grade far more than the same improvement in a light one. Raising a test average by 5 points in a 40% category adds 2 points to your course grade; the same 5 points in a 10% category adds half a point. Weighted maths tells you where your effort pays off."
+        "The practical consequence: improving a heavily weighted category moves your grade far more than the same improvement in a light one. Raising a test average by 5 points in a 40% category adds 2 points to your course grade; the same 5 points in a 10% category adds half a point. Weighted math tells you where your effort pays off."
       ]},
       { heading: "The weighted grade formula", paragraphs: [
         "Multiply each category score by its weight, add all of those products together, then divide by the total weight: weighted grade = sum(score x weight) / sum(weight). Weights can be entered as percentages (10, 20, 40) or as fractions (0.10, 0.20, 0.40) — the result is the same as long as you use one style consistently, because the division by the total weight cancels the scale out.",
@@ -688,7 +690,7 @@ export const newArticles: NewArticle[] = [
       { question: "How do I calculate a weighted grade by hand?", answer: "Multiply each score by its weight (as a fraction), add the products, and that sum is the grade when weights total 100%. If they total less, divide the sum by the total weight as a fraction. The worked example above shows every step." },
       { question: "What is the difference between a weighted grade and a GPA?", answer: "A weighted grade is one course's percentage, combined from weighted categories. A GPA converts each course's final grade to grade points on a 4.0 scale and averages them across courses, weighted by credit hours." },
       { question: "My scores are in points. Can I still weight them?", answer: "Yes — convert each category to a percentage first (points earned / points possible x 100), then apply the weights. Weighting raw points from categories with different totals gives a wrong answer." },
-      { question: "Can a weighted grade be above 100%?", answer: "Only if a score above 100% is entered, which happens with extra credit. The maths allows it; whether your school counts it is a syllabus question." }
+      { question: "Can a weighted grade be above 100%?", answer: "Only if a score above 100% is entered, which happens with extra credit. The math allows it; whether your school counts it is a syllabus question." }
     ],
     related: [{ href: "/final-grade-calculator", label: "Final Grade Calculator" }, { href: "/blog/calculate-final-grade-needed", label: "Final Grade Calculator And Score Needed Formula" }, { href: "/gpa-calculator", label: "GPA Calculator" }]
   },
@@ -737,7 +739,7 @@ export const newArticles: NewArticle[] = [
       ]},
       { heading: "Test before you print or share", paragraphs: [
         "Scan the generated code with a phone camera and with a second phone if possible, and confirm it opens the intended page or shows the intended text. Test at the size and distance people will actually use: a code that scans on a large screen may fail when printed small, and a code on a curved or glossy surface may fail from glare.",
-        "Keep good contrast and a clear margin around the code. The tool uses a margin of 1 module around the pattern. Do not cover the centre with a large logo, do not stretch the image so the squares become rectangles, and do not place text or graphics over the pattern."
+        "Keep good contrast and a clear margin around the code. The tool uses a margin of 1 module around the pattern. Do not cover the center with a large logo, do not stretch the image so the squares become rectangles, and do not place text or graphics over the pattern."
       ]},
       { heading: "Size, download, and printing", paragraphs: [
         "Select Download QR Code to save the image as qrcode.png, a 300-pixel square image. That size is suitable for screens and for small print, such as a card or a label. For a large poster, a 300-pixel image may look soft when enlarged, so test a printed copy at the final size before producing many copies.",
@@ -760,37 +762,37 @@ export const newArticles: NewArticle[] = [
   {
     slug: "use-color-picker-hex-rgb-hsl",
     title: "How to Use a Color Picker: HEX, RGB, and HSL Explained",
-    description: "Pick a colour, copy its HEX, RGB, and HSL values, choose shades, and check contrast before you use it.",
-    intro: "A colour picker gives you a reusable value for a colour, not just a visual swatch. The SmartEdgeTools Color Picker shows the selected colour in HEX, RGB, and HSL, and offers nine lighter and darker-looking shades to copy. This guide explains what each format means, how to use the shades, and how to check that text on that colour stays readable.",
+    description: "Pick a color, copy its HEX, RGB, and HSL values, choose shades, and check contrast before you use it.",
+    intro: "A color picker gives you a reusable value for a color, not just a visual swatch. The SmartEdgeTools Color Picker shows the selected color in HEX, RGB, and HSL, and offers nine lighter and darker-looking shades to copy. This guide explains what each format means, how to use the shades, and how to check that text on that color stays readable.",
     sections: [
-      { heading: "Pick a colour two ways", paragraphs: [
-        "Use the browser colour control to pick visually, or enter a six-digit HEX code directly. The tool starts with #E85D2F, a warm orange-red. When you change the colour, all formats update together, so copy the format your tool needs rather than retyping a value from another format and risking a typo.",
-        "HEX is the most common value in CSS and design tools. RGB gives the red, green, and blue channels as numbers. HSL gives hue as an angle, saturation as a percentage, and lightness as a percentage, which is often easier for adjusting how vivid or light a colour feels."
+      { heading: "Pick a color two ways", paragraphs: [
+        "Use the browser color control to pick visually, or enter a six-digit HEX code directly. The tool starts with #E85D2F, a warm orange-red. When you change the color, all formats update together, so copy the format your tool needs rather than retyping a value from another format and risking a typo.",
+        "HEX is the most common value in CSS and design tools. RGB gives the red, green, and blue channels as numbers. HSL gives hue as an angle, saturation as a percentage, and lightness as a percentage, which is often easier for adjusting how vivid or light a color feels."
       ]},
       { heading: "Worked example: #E85D2F", paragraphs: [
-        "For the starting colour #E85D2F, the red channel is 232, green is 93, and blue is 47, so the RGB value is rgb(232, 93, 47). In HSL, the hue is about 15 degrees, saturation about 80%, and lightness about 55%, written hsl(15, 80%, 55%). The exact rounded values shown by the tool are the ones to copy for your design.",
-        "HEX uses pairs of hexadecimal digits for red, green, and blue. E8 is 232 in decimal, 5D is 93, and 2F is 47. That is why the same colour can be written in three different notations without changing how it looks."
+        "For the starting color #E85D2F, the red channel is 232, green is 93, and blue is 47, so the RGB value is rgb(232, 93, 47). In HSL, the hue is about 15 degrees, saturation about 80%, and lightness about 55%, written hsl(15, 80%, 55%). The exact rounded values shown by the tool are the ones to copy for your design.",
+        "HEX uses pairs of hexadecimal digits for red, green, and blue. E8 is 232 in decimal, 5D is 93, and 2F is 47. That is why the same color can be written in three different notations without changing how it looks."
       ]},
       { heading: "Use the shades, but check them", paragraphs: [
-        "The shade row shows nine variations from darker to lighter, made by scaling the colour, and clicking a shade copies it. Shades are useful for hover states, backgrounds, borders, and accents that should feel related without being identical. Do not assume a shade is automatically readable for text: a light shade may be fine for a background but poor for small white text, and a dark shade may be fine for text but too heavy for a large background.",
-        "Name colours in your design system when you reuse them, such as brand orange, brand orange dark, and brand orange light, and record the HEX value with each name. That prevents small variations from spreading across pages."
+        "The shade row shows nine variations from darker to lighter, made by scaling the color, and clicking a shade copies it. Shades are useful for hover states, backgrounds, borders, and accents that should feel related without being identical. Do not assume a shade is automatically readable for text: a light shade may be fine for a background but poor for small white text, and a dark shade may be fine for text but too heavy for a large background.",
+        "Name colors in your design system when you reuse them, such as brand orange, brand orange dark, and brand orange light, and record the HEX value with each name. That prevents small variations from spreading across pages."
       ]},
       { heading: "Contrast is a separate check", paragraphs: [
-        "A colour value alone does not guarantee readable text. Check the contrast between the text colour and the background colour at the size and weight where it will appear, and do not use colour as the only way to communicate meaning, such as red for error with no icon or text. A colour that looks clear on your screen may be harder to read on a phone in bright light or for a person with low vision.",
+        "A color value alone does not guarantee readable text. Check the contrast between the text color and the background color at the size and weight where it will appear, and do not use color as the only way to communicate meaning, such as red for error with no icon or text. A color that looks clear on your screen may be harder to read on a phone in bright light or for a person with low vision.",
         "For important text, test the combination with a contrast checker and test it on a real device. For decorative elements, such as a border or a large illustration, exact contrast matters less, but keep the design consistent and avoid combinations that vibrate or strain the eye."
       ]},
       { heading: "The WCAG contrast numbers to aim for", paragraphs: [
-        "Contrast is measured as a ratio between the lighter and the darker colour, from 1:1 (identical colours, unreadable) to 21:1 (black on white). The Web Content Accessibility Guidelines (WCAG) set the AA benchmarks most sites are judged by: at least 4.5:1 for normal text, and at least 3:1 for large text — roughly 24 pixels or larger, or about 19 pixels if the text is bold. The stricter AAA level asks for 7:1 for normal text.",
-        "In practice: if a brand colour fails 4.5:1 against your background, walk down the picker's shade row toward the darker shades of the same colour and test again — a few steps darker usually keeps the colour's identity while passing. Reserve the lightest shades for backgrounds and large headings, and give body text a shade that clears 4.5:1 with room to spare, because a screen in bright light washes contrast out. Buttons and cards follow the same rule: the label text needs the ratio, not the button's background colour alone."
+        "Contrast is measured as a ratio between the lighter and the darker color, from 1:1 (identical colors, unreadable) to 21:1 (black on white). The Web Content Accessibility Guidelines (WCAG) set the AA benchmarks most sites are judged by: at least 4.5:1 for normal text, and at least 3:1 for large text — roughly 24 pixels or larger, or about 19 pixels if the text is bold. The stricter AAA level asks for 7:1 for normal text.",
+        "In practice: if a brand color fails 4.5:1 against your background, walk down the picker's shade row toward the darker shades of the same color and test again — a few steps darker usually keeps the color's identity while passing. Reserve the lightest shades for backgrounds and large headings, and give body text a shade that clears 4.5:1 with room to spare, because a screen in bright light washes contrast out. Buttons and cards follow the same rule: the label text needs the ratio, not the button's background color alone."
       ]}
     ],
-    table: { caption: "Colour formats at a glance", headers: ["Format", "Example for #E85D2F", "Common use"], rows: [["HEX", "#E85D2F", "CSS and most design tools"], ["RGB", "rgb(232, 93, 47)", "When channel values are needed"], ["HSL", "hsl(15, 80%, 55%)", "Adjusting vividness and lightness"]] },
-    takeaways: ["HEX, RGB, and HSL describe the same colour in different notations.", "Copy the format your tool needs, and copy shades directly to avoid typos.", "Check text contrast separately; a colour value alone does not guarantee readability."],
+    table: { caption: "Color formats at a glance", headers: ["Format", "Example for #E85D2F", "Common use"], rows: [["HEX", "#E85D2F", "CSS and most design tools"], ["RGB", "rgb(232, 93, 47)", "When channel values are needed"], ["HSL", "hsl(15, 80%, 55%)", "Adjusting vividness and lightness"]] },
+    takeaways: ["HEX, RGB, and HSL describe the same color in different notations.", "Copy the format your tool needs, and copy shades directly to avoid typos.", "Check text contrast separately; a color value alone does not guarantee readability."],
     faq: [
-      { question: "What is the difference between HEX and RGB?", answer: "HEX writes the red, green, and blue channels as hexadecimal pairs. RGB writes the same three channels as decimal numbers. Both describe the same colour." },
-      { question: "Can the picker sample a colour from a photo?", answer: "No. It shows values for the colour you pick or enter, and shades of that colour. It does not sample colours from an image or from another part of your screen." },
+      { question: "What is the difference between HEX and RGB?", answer: "HEX writes the red, green, and blue channels as hexadecimal pairs. RGB writes the same three channels as decimal numbers. Both describe the same color." },
+      { question: "Can the picker sample a color from a photo?", answer: "No. It shows values for the color you pick or enter, and shades of that color. It does not sample colors from an image or from another part of your screen." },
       { question: "How do I copy a shade?", answer: "Click the shade in the shade row. The tool copies that shade value for you to paste into your design." },
-      { question: "Why does my colour look different on another screen?", answer: "Screens differ in brightness, calibration, and colour settings, so the same value can look slightly different. Check important colours on the devices your audience will use." }
+      { question: "Why does my color look different on another screen?", answer: "Screens differ in brightness, calibration, and color settings, so the same value can look slightly different. Check important colors on the devices your audience will use." }
     ],
     related: [{ href: "/color-picker", label: "Color Picker" }, { href: "/image/resize", label: "Image Resizer" }, { href: "/qr-code", label: "QR Code Generator" }]
   },
@@ -847,7 +849,7 @@ export const newArticles: NewArticle[] = [
       ]},
       { heading: "Why counts differ between tools", paragraphs: [
         "Tools differ on edge cases: hyphenated words, numbers, abbreviations, URLs, and words joined by punctuation. One tool may count hello-world as one word and another as two, and one tool may count an abbreviation as several sentences. That does not mean one tool is broken; it means the counting rule differs.",
-        "For a formal limit, follow the rule of the organisation that set it, and check the result with their tool or method if they provide one. For everyday writing, use the same counter for drafts and final checks, so the counts are comparable."
+        "For a formal limit, follow the rule of the organization that set it, and check the result with their tool or method if they provide one. For everyday writing, use the same counter for drafts and final checks, so the counts are comparable."
       ]}
     ],
     table: { caption: "Worked word-counter examples", headers: ["Text", "Words", "Reading time"], rows: [["Hello world", "2", "1 min (rounded up)"], ["400 words of text", "400", "2 min"], ["401 words of text", "401", "3 min (rounded up)"]] },
@@ -867,11 +869,11 @@ export const newArticles: NewArticle[] = [
     intro: "Text case changes how words look, and in code it can also change meaning. The SmartEdgeTools Case Converter shows eight formats at once from the text you enter, and clicking a format copies it. This guide explains each format, when to use it, and when a case change can break something.",
     sections: [
       { heading: "Formats for ordinary writing", paragraphs: [
-        "UPPERCASE makes every letter capital, which is useful for short labels, warnings, or acronyms, but hard to read in long text and often read as shouting online. lowercase makes every letter small, which is useful for email addresses and some identifiers, but not for normal sentences. Title Case capitalises the first letter of each word, as in Hello World, and is common for headings. Sentence case capitalises only the first letter of the sentence, as in Hello world, and is common for body text and descriptions.",
-        "For headings, follow the style of the publication or organisation you are writing for, because title case rules differ on small words such as and, of, and the. The tool applies a simple first-letter rule; it does not apply a full publishing style guide, so check headings that contain small words or proper names."
+        "UPPERCASE makes every letter capital, which is useful for short labels, warnings, or acronyms, but hard to read in long text and often read as shouting online. lowercase makes every letter small, which is useful for email addresses and some identifiers, but not for normal sentences. Title Case capitalizes the first letter of each word, as in Hello World, and is common for headings. Sentence case capitalizes only the first letter of the sentence, as in Hello world, and is common for body text and descriptions.",
+        "For headings, follow the style of the publication or organization you are writing for, because title case rules differ on small words such as and, of, and the. The tool applies a simple first-letter rule; it does not apply a full publishing style guide, so check headings that contain small words or proper names."
       ]},
       { heading: "Formats for code and file names", paragraphs: [
-        "camelCase joins words with no spaces and capitalises each word after the first, as in helloWorld, and is common for variable and function names in many programming languages. snake_case joins words with underscores, as in hello_world, and is common for file names, database fields, and Python identifiers. kebab-case joins words with hyphens, as in hello-world, and is common for URLs, file names, and CSS class names.",
+        "camelCase joins words with no spaces and capitalizes each word after the first, as in helloWorld, and is common for variable and function names in many programming languages. snake_case joins words with underscores, as in hello_world, and is common for file names, database fields, and Python identifiers. kebab-case joins words with hyphens, as in hello-world, and is common for URLs, file names, and CSS class names.",
         "In code, case usually matters: helloWorld, HelloWorld, and hello_world can be three different names. Do not change case in code without checking the language and the existing names, and do not change case in passwords, URLs, or file paths without checking, because those can also be case-sensitive."
       ]},
       { heading: "Reverse case: a special case", paragraphs: [
@@ -885,7 +887,7 @@ export const newArticles: NewArticle[] = [
     table: { caption: "Text case formats for Hello World", headers: ["Format", "Result", "Common use"], rows: [["UPPERCASE", "HELLO WORLD", "Short labels and acronyms"], ["lowercase", "hello world", "Email and some identifiers"], ["Title Case", "Hello World", "Headings"], ["Sentence case", "Hello world", "Body text"], ["camelCase", "helloWorld", "Code names"], ["snake_case", "hello_world", "File and field names"], ["kebab-case", "hello-world", "URLs and CSS classes"], ["Reverse", "hELLO wORLD", "Fixing Caps Lock text"]] },
     takeaways: ["Title Case is for headings; Sentence case is for body text.", "In code, case usually matters, so check names before changing them.", "Always review proper names and acronyms after a case conversion."],
     faq: [
-      { question: "Does Title Case capitalise every word?", answer: "The tool capitalises the first letter of each word. Full publishing style guides have extra rules for small words, so check headings against the style you follow." },
+      { question: "Does Title Case capitalize every word?", answer: "The tool capitalizes the first letter of each word. Full publishing style guides have extra rules for small words, so check headings against the style you follow." },
       { question: "What is the difference between snake_case and kebab-case?", answer: "snake_case joins words with underscores, as in hello_world. kebab-case joins words with hyphens, as in hello-world." },
       { question: "Can changing case break code?", answer: "Yes. In many languages, variable and function names are case-sensitive, so helloWorld and HelloWorld can be different names." },
       { question: "How do I copy a converted result?", answer: "Click the format you want. The tool copies that result, and shows Copied for that format." }
@@ -971,7 +973,7 @@ export const newArticles: NewArticle[] = [
     intro: "Your GPA is a weighted average, not a simple average of your grades. Each letter grade becomes a number of grade points, courses with more credit hours count more heavily, and the final figure is total quality points divided by total credit hours. This guide shows the conversion scale, works through a full term by hand, and explains the school rules that can change an official result.",
     sections: [
       { heading: "The grade point scale", paragraphs: [
-        "On the standard unweighted 4.0 scale, A = 4.0, A- = 3.7, B+ = 3.3, B = 3.0, B- = 2.7, C+ = 2.3, C = 2.0, C- = 1.7, D+ = 1.3, D = 1.0, D- = 0.7, and F = 0.0. An A+ is also 4.0 on this scale, because 4.0 is the maximum. Not every school uses this exact scale: some have no plus and minus grades, some use a 4.3 scale, and weighted high-school GPAs can exceed 4.0 because honours and AP courses are given extra weight. Confirm which scale your school uses before comparing figures.",
+        "On the standard unweighted 4.0 scale, A = 4.0, A- = 3.7, B+ = 3.3, B = 3.0, B- = 2.7, C+ = 2.3, C = 2.0, C- = 1.7, D+ = 1.3, D = 1.0, D- = 0.7, and F = 0.0. An A+ is also 4.0 on this scale, because 4.0 is the maximum. Not every school uses this exact scale: some have no plus and minus grades, some use a 4.3 scale, and weighted high-school GPAs can exceed 4.0 because honors and AP courses are given extra weight. Confirm which scale your school uses before comparing figures.",
         "Two numbers come out of each course. Grade points are the per-credit value of the letter grade, and quality points are grade points multiplied by the course's credit hours. Quality points are what actually get added together."
       ]},
       { heading: "The formula, step by step", paragraphs: [
@@ -987,7 +989,7 @@ export const newArticles: NewArticle[] = [
         "For example, a term GPA of 3.60 over 12 credits followed by a term GPA of 3.00 over 15 credits does not average to 3.30. The quality points are 43.2 and 45.0, so the cumulative GPA is 88.2 ÷ 27 = 3.27. The second term counts more because it contains more credits."
       ]},
       { heading: "Common mistakes and things to check", paragraphs: [
-        "The most common error is averaging grade points without weighting by credits. Others include leaving out a course you would rather forget (an F still counts, with 0.0 points but its credit hours still in the denominator), entering a pass/fail course as if it had a letter grade, and mixing two different scales, such as entering weighted honours points into an unweighted calculation.",
+        "The most common error is averaging grade points without weighting by credits. Others include leaving out a course you would rather forget (an F still counts, with 0.0 points but its credit hours still in the denominator), entering a pass/fail course as if it had a letter grade, and mixing two different scales, such as entering weighted honors points into an unweighted calculation.",
         "School policies also matter. A repeated course may replace the earlier grade, count both attempts, or average them, depending on the institution. Rounding differs too: some schools truncate rather than round, so a calculated 3.249 may appear as 3.24 on an official transcript. Use a calculator for planning and estimates, and treat the official transcript as the record."
       ]},
       { heading: "Using a calculator without fooling yourself", paragraphs: [
@@ -998,10 +1000,10 @@ export const newArticles: NewArticle[] = [
     table: { caption: "Worked example: quality points by course", headers: ["Course", "Grade", "Grade points", "Credits", "Quality points"], rows: [["English", "A", "4.0", "3", "12.0"], ["Mathematics", "B+", "3.3", "4", "13.2"], ["History", "A-", "3.7", "3", "11.1"], ["Biology", "C", "2.0", "3", "6.0"], ["Total", "—", "—", "13", "42.3 (GPA 3.25)"]] },
     takeaways: ["Convert each letter grade to grade points, then multiply by credit hours.", "Divide total quality points by total credit hours — never average grade points directly unless all credits are equal.", "Check your school's scale, repeat-course, and rounding rules before treating a result as official."],
     faq: [
-      { question: "What is a good GPA?", answer: "On a 4.0 scale, 3.0 is a B average and 3.5 sits between B+ and A-. What counts as good depends on your school, programme, and goals; many honours designations start around 3.5, but requirements are set by each institution." },
+      { question: "What is a good GPA?", answer: "On a 4.0 scale, 3.0 is a B average and 3.5 sits between B+ and A-. What counts as good depends on your school, program, and goals; many honors designations start around 3.5, but requirements are set by each institution." },
       { question: "Does an F count in GPA?", answer: "Yes, at most schools. An F is worth 0.0 grade points, but its credit hours still count in the total, which is why one F lowers a GPA substantially." },
       { question: "How do I raise my GPA fastest?", answer: "Focus on high-credit courses, where each grade step changes the most quality points, and remember that the more credits you have already completed, the more new quality points are needed to move the average." },
-      { question: "Is a weighted GPA the same thing?", answer: "No. A weighted GPA adds extra points for honours, AP, or advanced courses and can exceed 4.0. This guide and the SmartEdgeTools calculator use the standard unweighted 4.0 scale." }
+      { question: "Is a weighted GPA the same thing?", answer: "No. A weighted GPA adds extra points for honors, AP, or advanced courses and can exceed 4.0. This guide and the SmartEdgeTools calculator use the standard unweighted 4.0 scale." }
     ],
     related: [{ href: "/gpa-calculator", label: "GPA Calculator" }, { href: "/final-grade-calculator", label: "Final Grade Calculator" }, { href: "/percentage-calculator", label: "Percentage Calculator" }]
   }

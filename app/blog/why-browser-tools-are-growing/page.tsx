@@ -39,7 +39,7 @@ export default function ArticlePage() {
 
           <h2 className="text-2xl font-semibold text-gray-900">2. The same workflow can work across devices</h2>
           <p>
-            A responsive web tool can be used on a desktop at work and on a phone when travelling. That
+            A responsive web tool can be used on a desktop at work and on a phone when traveling. That
             does not mean every tool is equally good on every screen, so mobile layout and clear controls
             are still important quality factors.
           </p>

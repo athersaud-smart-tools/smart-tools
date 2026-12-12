@@ -150,7 +150,7 @@ export const categories: CategoryDef[] = [
     mistakes:
       "The common weight mistakes are rounding 1 kg to 2 lb (it is 2.205 lb, a 10% error at luggage-allowance sizes), confusing ounces of weight with fluid ounces of volume, and forgetting that a stone is 14 pounds, not 10. When an airline limit or a recipe matters, use the exact factor and check the direction before you rely on the result.",
     example:
-      "A traveller who weighs 154 lb is 154 × 0.45359237 = 69.85 kg on a metric scale — the figure a clinic or a luggage scale abroad will show. A 500 g bag of flour is 500 × 0.03527396 = 17.64 oz for an American recipe. And a 23 kg checked-bag allowance is 23 × 2.20462 = 50.7 lb, which is why a bag that feels fine at 48 lb at home is close to the limit.",
+      "A traveler who weighs 154 lb is 154 × 0.45359237 = 69.85 kg on a metric scale — the figure a clinic or a luggage scale abroad will show. A 500 g bag of flour is 500 × 0.03527396 = 17.64 oz for an American recipe. And a 23 kg checked-bag allowance is 23 × 2.20462 = 50.7 lb, which is why a bag that feels fine at 48 lb at home is close to the limit.",
     units: [
       {
         id: "gram",
@@ -254,7 +254,7 @@ export const categories: CategoryDef[] = [
         definition:
           "The kelvin is the SI base unit of temperature. It starts at absolute zero, the coldest possible temperature, and uses the same step size as Celsius: 0 K = −273.15 °C. It is written without a degree symbol: 300 K, not 300 °K.",
         usage:
-          "Kelvin is used in science and engineering, and for the colour temperature of light bulbs and screens, where 6,500 K approximates daylight.",
+          "Kelvin is used in science and engineering, and for the color temperature of light bulbs and screens, where 6,500 K approximates daylight.",
       },
     ],
   },
@@ -263,12 +263,12 @@ export const categories: CategoryDef[] = [
     name: "Volume",
     baseUnitId: "liter",
     intro:
-      "Volume conversions are where cooking, fuel, aquariums and drinks packaging meet — and where the US and UK systems genuinely differ. Every unit in this category on this site is labelled US or metric explicitly, because a US gallon, pint and cup are all smaller than their old imperial namesakes.",
-    note: "One US gallon is exactly 3.785411784 liters; one UK (imperial) gallon is 4.54609 liters, about 20% larger. US fluid ounces, cups, pints and quarts on this site are the US customary units used on American packaging and in American recipes. UK volume conversions will be added as their own clearly labelled pages rather than mixed into these.",
+      "Volume conversions are where cooking, fuel, aquariums and drinks packaging meet — and where the US and UK systems genuinely differ. Every unit in this category on this site is labeled US or metric explicitly, because a US gallon, pint and cup are all smaller than their old imperial namesakes.",
+    note: "One US gallon is exactly 3.785411784 liters; one UK (imperial) gallon is 4.54609 liters, about 20% larger. US fluid ounces, cups, pints and quarts on this site are the US customary units used on American packaging and in American recipes. UK volume conversions will be added as their own clearly labeled pages rather than mixed into these.",
     mistakes:
       "The expensive volume mistakes are using a UK gallon where a US gallon is meant (a 20% error on fuel and tank sizes), treating fluid ounces as weight ounces, and assuming a 'cup' is the same everywhere: a US cup is 236.588 mL, a metric cup is 250 mL, and a mug from the cupboard is neither. Check which system a recipe or label uses before converting.",
     example:
-      "A 500 mL drinks bottle holds 500 × 0.033814 = 16.9 US fluid ounces, which is why imported bottles are often labelled '16.9 fl oz'. A 10-gallon aquarium takes 10 × 3.785411784 = 37.85 liters — but only if those are US gallons; 10 UK gallons would be 45.46 liters, a difference of two full buckets of water. For a recipe, 2 US cups of milk is 2 × 236.588 = 473 mL, close to half a liter but not exactly.",
+      "A 500 mL drinks bottle holds 500 × 0.033814 = 16.9 US fluid ounces, which is why imported bottles are often labeled '16.9 fl oz'. A 10-gallon aquarium takes 10 × 3.785411784 = 37.85 liters — but only if those are US gallons; 10 UK gallons would be 45.46 liters, a difference of two full buckets of water. For a recipe, 2 US cups of milk is 2 × 236.588 = 473 mL, close to half a liter but not exactly.",
     units: [
       {
         id: "milliliter",
@@ -335,12 +335,12 @@ export const categories: CategoryDef[] = [
     name: "Speed",
     baseUnitId: "kmh",
     intro:
-      "Speed conversions are mostly a two-unit world: kilometres per hour across the metric world, and miles per hour in the United States and the United Kingdom. Converting between them matters for speed limits, travel times, running pace and vehicle data.",
-    note: "One mile is exactly 1.609344 kilometres, so 1 mph is exactly 1.609344 km/h. A useful mental check: multiply mph by 1.6 for a close km/h estimate — 60 mph ≈ 96 km/h, and the exact figure is 96.56 km/h.",
+      "Speed conversions are mostly a two-unit world: kilometers per hour across the metric world, and miles per hour in the United States and the United Kingdom. Converting between them matters for speed limits, travel times, running pace and vehicle data.",
+    note: "One mile is exactly 1.609344 kilometers, so 1 mph is exactly 1.609344 km/h. A useful mental check: multiply mph by 1.6 for a close km/h estimate — 60 mph ≈ 96 km/h, and the exact figure is 96.56 km/h.",
     mistakes:
       "The usual speed mistakes are converting the distance but forgetting it is *per hour* on both sides (no separate time conversion is needed), and reading a car's km/h speedometer against mph speed-limit signs abroad. When a journey time matters, convert the speed first, then divide the distance in the matching unit.",
     example:
-      "Driving at 60 mph in a country with km/h signs means travelling at 60 × 1.609344 = 96.56 km/h, so a 110 km/h limit is about 68 mph, not a number you can guess by rounding the sign. For running, pace conversions go through meters per second: a sprinter covering 100 m in 10 seconds averages exactly 10 m/s, which is 10 × 3.6 = 36 km/h, or 36 ÷ 1.609344 = 22.37 mph. A marathon runner at a steady 12 km/h is moving at 3.33 m/s — the ×3.6 bridge between km/h and m/s is the one conversion in this category worth memorising, because it also runs wind speeds, cycling data and physics problems.",
+      "Driving at 60 mph in a country with km/h signs means traveling at 60 × 1.609344 = 96.56 km/h, so a 110 km/h limit is about 68 mph, not a number you can guess by rounding the sign. For running, pace conversions go through meters per second: a sprinter covering 100 m in 10 seconds averages exactly 10 m/s, which is 10 × 3.6 = 36 km/h, or 36 ÷ 1.609344 = 22.37 mph. A marathon runner at a steady 12 km/h is moving at 3.33 m/s — the ×3.6 bridge between km/h and m/s is the one conversion in this category worth memorizing, because it also runs wind speeds, cycling data and physics problems.",
     units: [
       {
         id: "kmh",
@@ -349,7 +349,7 @@ export const categories: CategoryDef[] = [
         symbol: "km/h",
         toBase: 1,
         definition:
-          "Kilometres per hour measures how many kilometres something travels in one hour. It is the standard road-speed unit in the metric world.",
+          "Kilometers per hour measures how many kilometers something travels in one hour. It is the standard road-speed unit in the metric world.",
         usage:
           "km/h is used for speed limits and vehicle speedometers in most countries, and for wind speeds in many weather services.",
       },
@@ -360,7 +360,7 @@ export const categories: CategoryDef[] = [
         symbol: "mph",
         toBase: 1.609344,
         definition:
-          "Miles per hour measures how many miles something travels in one hour. One mph is exactly 1.609344 km/h, because the mile is defined from the kilometre.",
+          "Miles per hour measures how many miles something travels in one hour. One mph is exactly 1.609344 km/h, because the mile is defined from the kilometer.",
         usage:
           "mph is the road-speed unit of the United States and the United Kingdom, and the unit of most US weather wind reports.",
       },
@@ -407,7 +407,7 @@ export const categories: CategoryDef[] = [
         symbol: "ac",
         toBase: 4046.8564224,
         definition:
-          "An acre is a unit of land area in the imperial and US customary systems, exactly 43,560 square feet (about 4,047 m²). Historically it was the amount of land one man and an ox could plough in a day.",
+          "An acre is a unit of land area in the imperial and US customary systems, exactly 43,560 square feet (about 4,047 m²). Historically it was the amount of land one man and an ox could plow in a day.",
         usage:
           "Acres measure farms, estates, parks and large land parcels in the US and UK. A football field including end zones is about 1.32 acres.",
       },
@@ -488,7 +488,7 @@ export type PairDef = {
 };
 
 // Phase 1 PILOT set: the Top 40 head pairs from the expansion plan (§7).
-// Order matters: related-conversion links are drawn from neighbours in this list.
+// Order matters: related-conversion links are drawn from neighbors in this list.
 export const pairs: PairDef[] = [
   // ── Length (14) ──────────────────────────────────────────────────────────
   { category: "length", slug: "cm-to-inches", from: "centimeter", to: "inch", values: [1, 2, 3, 5, 10, 15, 20, 25, 30, 50, 80, 100], example: 15,
@@ -510,7 +510,7 @@ export const pairs: PairDef[] = [
   { category: "length", slug: "meters-to-feet", from: "meter", to: "foot", values: [1, 2, 3, 5, 10, 15, 20, 30, 50, 100], example: 10,
     useCase: "Heights of buildings, room dimensions, diving depths and aircraft are given in meters in most countries and in feet in the US — and aviation worldwide uses feet, so pilots convert constantly.",
     mistake: "1 meter is 3.281 feet, not 3 feet. Calling a 30 m building '90 feet' understates it by nearly 8 feet; the rough shortcut only works for quick estimates.",
-    faq: { q: "How tall is a 10 meter building in feet?", a: "10 m = 32.81 feet, roughly a three-storey building. A quick mental check is to multiply meters by 3.3." } },
+    faq: { q: "How tall is a 10 meter building in feet?", a: "10 m = 32.81 feet, roughly a three-story building. A quick mental check is to multiply meters by 3.3." } },
   { category: "length", slug: "feet-to-meters", from: "foot", to: "meter", values: [1, 3, 5, 6, 10, 15, 20, 30, 50, 100], example: 6,
     useCase: "Heights in the US are quoted in feet — a 6 foot person, a 30 foot tree, a 10 foot ceiling — and converting to meters is how everyone else pictures them, and how science records them.",
     mistake: "Feet-and-inches heights are not decimals: 5 ft 10 in is 5.833 ft (70 inches), which is 1.778 m. Typing 5.10 ft gives a wrong, shorter result.",
@@ -550,13 +550,13 @@ export const pairs: PairDef[] = [
 
   // ── Weight (10) ──────────────────────────────────────────────────────────
   { category: "weight", slug: "kg-to-lbs", from: "kilogram", to: "pound", values: [1, 2, 5, 10, 20, 30, 50, 60, 70, 80, 90, 100], example: 70,
-    useCase: "The most-searched weight conversion in the world: body weight, airline luggage allowances, gym weights and parcel limits are set in kilograms in most countries and in pounds in the US, so travellers, athletes and shoppers convert kg to lbs constantly.",
+    useCase: "The most-searched weight conversion in the world: body weight, airline luggage allowances, gym weights and parcel limits are set in kilograms in most countries and in pounds in the US, so travelers, athletes and shoppers convert kg to lbs constantly.",
     mistake: "Never round the factor to 2: a 23 kg suitcase is 50.7 lb, not 46 lb. Against a 50 lb airline limit, that rounding is the difference between boarding and paying an excess fee.",
     faq: { q: "How many lbs is 23 kg of luggage?", a: "23 kg × 2.20462 = 50.71 lb. That is why the common 23 kg international baggage allowance sits right at the 50 lb limit used by US airlines." } },
   { category: "weight", slug: "lbs-to-kg", from: "pound", to: "kilogram", values: [1, 2, 5, 10, 20, 50, 100, 120, 150, 180, 200, 220], example: 150,
     useCase: "US body weights, dumbbells, luggage and product weights are in pounds; kilograms are needed for medical records, international shipping, European gym equipment and science.",
     mistake: "Dividing by 2 instead of 2.20462 overstates kilograms by about 10%: 150 lb is 68.04 kg, not 75 kg — a serious error if the number feeds a dosage or a freight bill.",
-    faq: { q: "What is 200 lbs in kg?", a: "200 × 0.45359237 = 90.72 kg. The halfway landmark worth memorising: 100 lb ≈ 45.4 kg." } },
+    faq: { q: "What is 200 lbs in kg?", a: "200 × 0.45359237 = 90.72 kg. The halfway landmark worth memorizing: 100 lb ≈ 45.4 kg." } },
   { category: "weight", slug: "grams-to-ounces", from: "gram", to: "ounce", values: [10, 25, 50, 100, 200, 250, 400, 500, 750, 1000], example: 250,
     useCase: "Recipes and nutrition labels are the battleground: metric recipes weigh ingredients in grams while US recipes and scales speak ounces, so bakers convert grams to ounces for butter, flour and chocolate every day.",
     mistake: "A recipe 'ounce' is weight here — do not pour it into a measuring jug as fluid ounces. 100 g of flour is 3.53 oz by weight but about 6 fl oz by volume.",
@@ -592,7 +592,7 @@ export const pairs: PairDef[] = [
 
   // ── Temperature (4) ──────────────────────────────────────────────────────
   { category: "temperature", slug: "celsius-to-fahrenheit", from: "celsius", to: "fahrenheit", values: [-40, -20, -10, 0, 5, 10, 15, 20, 25, 30, 37, 40, 100], example: 20,
-    useCase: "The weather conversion: forecasts, ovens, fevers and travel plans are in Celsius for most of the world and Fahrenheit in the US, so this is looked up daily by travellers, cooks and parents checking a temperature.",
+    useCase: "The weather conversion: forecasts, ovens, fevers and travel plans are in Celsius for most of the world and Fahrenheit in the US, so this is looked up daily by travelers, cooks and parents checking a temperature.",
     mistake: "Both steps matter: multiply by 9/5 AND add 32. 20 °C × 9/5 alone gives 36, which is not a temperature on either scale's weather range — the real answer is 68 °F.",
     faq: { q: "What is a fever in Fahrenheit if the thermometer shows 38 °C?", a: "38 °C = 100.4 °F, which is the commonly used fever threshold. Normal body temperature, 37 °C, is 98.6 °F." } },
   { category: "temperature", slug: "fahrenheit-to-celsius", from: "fahrenheit", to: "celsius", values: [-40, 0, 10, 20, 32, 40, 50, 60, 70, 80, 90, 98.6, 100, 212], example: 98.6,
@@ -600,17 +600,17 @@ export const pairs: PairDef[] = [
     mistake: "Subtract 32 BEFORE you scale: (98.6 − 32) × 5/9 = 37 °C. Scaling first gives a nonsense answer over 54, a common slip when people rush this formula.",
     faq: { q: "What oven temperature is 350 °F in Celsius?", a: "350 °F = 176.7 °C, universally rounded to 175 °C or 180 °C in recipes (gas mark 4). US recipes bake at 350 °F more than any other temperature." } },
   { category: "temperature", slug: "celsius-to-kelvin", from: "celsius", to: "kelvin", values: [-40, 0, 20, 25, 37, 100, 200], example: 25,
-    useCase: "Science runs on Kelvin: physics, chemistry, astronomy and light-bulb colour temperatures are in kelvin, and converting from the Celsius of everyday life is a single +273.15 step.",
+    useCase: "Science runs on Kelvin: physics, chemistry, astronomy and light-bulb color temperatures are in kelvin, and converting from the Celsius of everyday life is a single +273.15 step.",
     mistake: "Kelvin takes no degree symbol and no degrees word: write 298.15 K, not 298.15 °K. Also remember the offset is exact — 273.15, not 273 — when a calculation feeds further science.",
-    faq: { q: "What is room temperature in kelvin?", a: "A comfortable 20–25 °C room is 293.15–298.15 K. Laboratories often standardise on 298.15 K (25 °C) for reporting measurements." } },
+    faq: { q: "What is room temperature in kelvin?", a: "A comfortable 20–25 °C room is 293.15–298.15 K. Laboratories often standardize on 298.15 K (25 °C) for reporting measurements." } },
   { category: "temperature", slug: "kelvin-to-celsius", from: "kelvin", to: "celsius", values: [0, 100, 200, 250, 273.15, 293.15, 300, 310, 373.15], example: 300,
-    useCase: "Scientific papers, datasheets and lighting specifications give kelvin; converting to Celsius translates absolute temperatures — and bulb colour temperatures like 6,500 K daylight — into everyday terms.",
+    useCase: "Scientific papers, datasheets and lighting specifications give kelvin; converting to Celsius translates absolute temperatures — and bulb color temperatures like 6,500 K daylight — into everyday terms.",
     mistake: "Do not scale anything: the kelvin and Celsius degrees are the same size, so the only step is subtracting 273.15. Multiplying or dividing here is always wrong.",
     faq: { q: "Can kelvin be negative?", a: "No. 0 K is absolute zero, the lowest possible temperature, equal to −273.15 °C. Every real temperature converts to a positive kelvin value." } },
 
   // ── Volume (8) ───────────────────────────────────────────────────────────
   { category: "volume", slug: "liters-to-gallons", from: "liter", to: "gallon-us", values: [1, 2, 4, 5, 10, 19, 20, 40, 50, 100, 200], example: 50,
-    useCase: "Fuel tanks, aquariums, water storage and paint are sold by the liter in most countries and by the gallon in the US, so vehicle owners, fishkeepers and travellers convert liters to US gallons to compare capacities and prices.",
+    useCase: "Fuel tanks, aquariums, water storage and paint are sold by the liter in most countries and by the gallon in the US, so vehicle owners, fishkeepers and travelers convert liters to US gallons to compare capacities and prices.",
     mistake: "Say which gallon you mean out loud before calculating: this page is US gallons (3.785 L). A 50 L tank is 13.2 US gallons but only 11.0 UK gallons — using the wrong one misjudges a tank by a fifth.",
     faq: { q: "How many gallons is a 40 liter fuel tank?", a: "40 ÷ 3.785411784 = 10.57 US gallons — a typical small-car tank, which the same maker would advertise as about 10.6 gallons in the US." } },
   { category: "volume", slug: "gallons-to-liters", from: "gallon-us", to: "liter", values: [1, 2, 3, 5, 10, 12, 15, 20, 25], example: 12,
@@ -626,11 +626,11 @@ export const pairs: PairDef[] = [
     mistake: "For dry ingredients the cup-to-mL answer is volume only: a cup of flour is 236.588 mL of space but typically about 120–125 g of weight. Do not read the mL result as grams except for water-like liquids.",
     faq: { q: "How many mL is half a cup?", a: "Half a US cup = 118.294 mL, usually rounded to 120 mL in adapted recipes. A quarter cup is 59.147 mL, close to 60 mL or 4 tablespoons." } },
   { category: "volume", slug: "fluid-ounces-to-ml", from: "fluid-ounce-us", to: "milliliter", values: [1, 2, 3.3, 4, 6, 8, 12, 16, 20, 32], example: 12,
-    useCase: "Drinks cans, coffee sizes, perfume bottles and US medicine doses are labelled in fluid ounces; milliliters are the world standard on the same shelves, so shoppers and travellers convert fl oz to mL to compare like with like.",
-    mistake: "The US fluid ounce (29.574 mL) and the UK fluid ounce (28.413 mL) differ by about 4%; a US-labelled drink poured into UK measures will seem slightly generous. This page converts the US unit.",
+    useCase: "Drinks cans, coffee sizes, perfume bottles and US medicine doses are labeled in fluid ounces; milliliters are the world standard on the same shelves, so shoppers and travelers convert fl oz to mL to compare like with like.",
+    mistake: "The US fluid ounce (29.574 mL) and the UK fluid ounce (28.413 mL) differ by about 4%; a US-labeled drink poured into UK measures will seem slightly generous. This page converts the US unit.",
     faq: { q: "Why is a 12 fl oz can listed as 355 mL?", a: "12 × 29.5735295625 = 354.88 mL, which labels round to 355 mL. The same rounding explains 16 fl oz = 473 mL on pint cans and cups." } },
   { category: "volume", slug: "ml-to-fluid-ounces", from: "milliliter", to: "fluid-ounce-us", values: [30, 50, 100, 150, 250, 330, 355, 500, 750, 1000], example: 355,
-    useCase: "Metric bottles and cans — 330 mL of soda, 750 mL of wine, 1,000 mL of water — meet US fluid-ounce labelling at every border and airport, and mL to fl oz is how travellers check liquid limits and serving sizes.",
+    useCase: "Metric bottles and cans — 330 mL of soda, 750 mL of wine, 1,000 mL of water — meet US fluid-ounce labelling at every border and airport, and mL to fl oz is how travelers check liquid limits and serving sizes.",
     mistake: "Airline liquid limits are the expensive place to slip: 100 mL is 3.38 fl oz, and the US 3.4 fl oz rule is the same limit rounded — a 4 fl oz bottle (118 mL) exceeds both.",
     faq: { q: "How many fl oz is a 750 mL wine bottle?", a: "750 ÷ 29.574 = 25.36 fl oz — exactly five 5 fl oz glasses, which is why 750 mL became the standard bottle worldwide." } },
   { category: "volume", slug: "fluid-ounces-to-liters", from: "fluid-ounce-us", to: "liter", values: [1, 2, 4, 8, 12, 16, 20, 32, 64, 128], example: 16,
@@ -638,7 +638,7 @@ export const pairs: PairDef[] = [
     mistake: "The US fluid ounce (29.574 mL) and the UK imperial fluid ounce (28.413 mL) differ by about 4%, so a UK recipe converted with US ounces runs slightly over. This page converts the US unit; one UK fluid ounce is 0.0284131 liters.",
     faq: { q: "How many liters is 16 fl oz?", a: "16 × 0.0295735 = 0.473176 liters, about 0.47 L — a US pint. And 128 fl oz is exactly one US gallon, 3.78541 liters." } },
   { category: "volume", slug: "liters-to-fluid-ounces", from: "liter", to: "fluid-ounce-us", values: [1, 1.5, 2, 3, 4, 5], example: 2,
-    useCase: "Big metric bottles — 1, 1.5 and 2 liter sodas and waters — are labelled in liters even in US stores, while servings on the same label are in fluid ounces, so this conversion bridges the bottle and the glass.",
+    useCase: "Big metric bottles — 1, 1.5 and 2 liter sodas and waters — are labeled in liters even in US stores, while servings on the same label are in fluid ounces, so this conversion bridges the bottle and the glass.",
     mistake: "Do not round a liter to a quart in precise work: a liter is 33.814 fl oz and a US quart is 32 fl oz, so the shortcut loses almost two ounces per liter.",
     faq: { q: "How many 8 fl oz servings are in a 2 liter bottle?", a: "2 L = 67.63 fl oz, so about 8.45 glasses of 8 fl oz — eight full glasses and a generous half, not the ten servings labels sometimes claim with smaller pours." } },
   { category: "volume", slug: "cups-to-liters", from: "cup-us", to: "liter", values: [1, 2, 3, 4, 6, 8, 12, 16], example: 4,
