@@ -129,9 +129,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 2026-12-11: AdSense audit fixes for unit categories, public wording, article metadata and two guides.
   const updatedDec11 = new Set(["/unit-converter", "/ai-rewrite", "/about", "/privacy-policy", "/blog/how-online-calculators-save-time", "/blog/why-browser-tools-are-growing", "/blog/improve-text-ai-safely"]);
 
+  // 2026-12-12: tip sentence corrected; loan rate wording and image guide title clarified after a six guide spot check.
+  const updatedDec12 = new Set(["/blog/how-to-calculate-tip", "/blog/calculate-monthly-loan-payments", "/blog/compress-image-under-100-kb"]);
+
   const base = routes.map(({ path, changeFrequency, priority }) => ({
     url: `${siteUrl}${path}`,
-    lastModified: new Date(updatedDec11.has(path) ? "2026-12-11" : updatedDec9.has(path) ? "2026-12-09" : updatedNov25.has(path) ? "2026-11-25" : updatedNov22.has(path) ? "2026-11-22" : updatedNov15.has(path) ? "2026-11-15" : updatedNov6.has(path) ? "2026-11-06" : updatedPaths.has(path) ? "2026-11-03" : "2026-11-01"),
+    lastModified: new Date(updatedDec12.has(path) ? "2026-12-12" : updatedDec11.has(path) ? "2026-12-11" : updatedDec9.has(path) ? "2026-12-09" : updatedNov25.has(path) ? "2026-11-25" : updatedNov22.has(path) ? "2026-11-22" : updatedNov15.has(path) ? "2026-11-15" : updatedNov6.has(path) ? "2026-11-06" : updatedPaths.has(path) ? "2026-11-03" : "2026-11-01"),
     changeFrequency,
     priority,
   }));

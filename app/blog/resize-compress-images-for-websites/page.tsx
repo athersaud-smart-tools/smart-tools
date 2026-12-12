@@ -49,7 +49,7 @@ export default function ArticlePage() {
 
           <h2 className="text-2xl font-semibold text-gray-900">3. Choose a suitable file format</h2>
           <ul className="list-disc space-y-3 pl-6">
-            <li><strong>JPEG/JPG:</strong> Often suitable for photographs with many colours. Repeatedly saving a JPEG can reduce quality, so work from the original when possible.</li>
+            <li><strong>JPEG/JPG:</strong> Often suitable for photographs with many colors. Repeatedly saving a JPEG can reduce quality, so work from the original when possible.</li>
             <li><strong>PNG:</strong> Useful for screenshots, interface graphics, and images that need transparency. Photos saved as PNG can be much larger than JPEG files.</li>
             <li><strong>WebP:</strong> Often offers good compression for web use, but check that the website, form, or recipient accepts it.</li>
             <li><strong>SVG:</strong> Best suited to vector artwork such as simple logos and icons, not ordinary photographs. Only use SVG files from sources you trust.</li>
@@ -61,7 +61,7 @@ export default function ArticlePage() {
 
           <h2 className="text-2xl font-semibold text-gray-900">4. Compress gradually and compare</h2>
           <p>
-            Compression can reduce file size, but stronger compression may introduce blockiness, smudged details, colour
+            Compression can reduce file size, but stronger compression may introduce blockiness, smudged details, color
             banding, or fuzzy text. Start with a moderate setting if one is available, then compare the result with the
             original at the size people will actually view it. For images containing small text or sharp edges, inspect
             those areas closely.
