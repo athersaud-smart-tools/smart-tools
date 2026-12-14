@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { JsonLd, articleSchema, breadcrumbSchema } from "../../lib/jsonld";
 import { ArticleBody, newArticles } from "../new-articles";
 import TipCalculatorTool from "../../components/TipCalculatorTool";
+import DaysCalculatorTool from "../../components/DaysCalculatorTool";
 
 const updatedDate = "2026-11-01";
 
@@ -77,6 +78,12 @@ export default async function NewArticlePage({ params }: { params: Promise<{ slu
           <p className="mt-4 text-lg leading-8 text-gray-600">{article.intro}</p>
           <p className="mt-3 text-sm text-gray-500">By Ather Saud · Updated on {formatUpdated(updated)}</p>
         </header>
+        {slug === "how-many-days-between-two-dates" && (
+          <div className="tool-container mt-10">
+            <DaysCalculatorTool heading="h2" />
+            <p className="mt-4 text-center text-sm text-gray-500">Try it with your own dates. The calculator above uses the standard count this guide explains.</p>
+          </div>
+        )}
         {slug === "how-to-calculate-tip" && (
           <div className="tool-container mt-10">
             <TipCalculatorTool heading="h2" />

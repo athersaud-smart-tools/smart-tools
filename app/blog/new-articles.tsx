@@ -532,8 +532,9 @@ export const newArticles: NewArticle[] = [
   },
   {
     slug: "how-many-days-between-two-dates",
-    title: "How Many Days Between Two Dates? (And How to Count Them)",
-    description: "Count the days between two dates exactly: the by-hand method, the inclusive vs exclusive off-by-one question, leap years, and converting a day count into weeks and months.",
+    title: "How Many Days Between Two Dates? Free Calculator And Count Guide",
+    description: "Use the free calculator to count days between two dates, then learn the by hand method, the inclusive count question, leap years, and weeks conversion.",
+    updated: "2026-12-14",
     intro: "Counting days between two dates sounds trivial until the answer matters — a deadline, a countdown, a rental, a project plan — and two people counting the same span get answers that differ by one. This guide shows how the count works, works the examples by hand, and explains the one decision that causes almost every disagreement: whether the end date itself is counted.",
     sections: [
       { heading: "What the count means", paragraphs: [

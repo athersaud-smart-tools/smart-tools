@@ -45,9 +45,9 @@ export default function TextCaseConverter() {
         <Link href="/" className="btn-back">← Back to Tools</Link>
 
         <div className="tool-container" style={{ maxWidth: 640 }}>
-          <h1>📝 Text Case Converter</h1>
+          <h1>📝 Uppercase And Lowercase Converter</h1>
           <p style={{ color: "var(--ink2)", marginBottom: "1.5rem", lineHeight: 1.6 }}>
-            Convert your text to any case format instantly!
+            Convert uppercase to lowercase, lowercase to uppercase, or any other case format instantly. Paste your text, then click a format to copy it.
           </p>
 
           <div style={{ marginBottom: "1.5rem" }}>

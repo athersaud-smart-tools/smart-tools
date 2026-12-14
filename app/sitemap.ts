@@ -132,9 +132,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 2026-12-12: tip sentence corrected; loan rate wording and image guide title clarified after a six guide spot check.
   const updatedDec12 = new Set(["/blog/how-to-calculate-tip", "/blog/calculate-monthly-loan-payments", "/blog/compress-image-under-100-kb"]);
 
+  // 2026-12-14: days calculator embedded in its guide; text case title clarified for both conversion directions.
+  const updatedDec14 = new Set(["/blog/how-many-days-between-two-dates", "/days-between-dates", "/text-case"]);
+
   const base = routes.map(({ path, changeFrequency, priority }) => ({
     url: `${siteUrl}${path}`,
-    lastModified: new Date(updatedDec12.has(path) ? "2026-12-12" : updatedDec11.has(path) ? "2026-12-11" : updatedDec9.has(path) ? "2026-12-09" : updatedNov25.has(path) ? "2026-11-25" : updatedNov22.has(path) ? "2026-11-22" : updatedNov15.has(path) ? "2026-11-15" : updatedNov6.has(path) ? "2026-11-06" : updatedPaths.has(path) ? "2026-11-03" : "2026-11-01"),
+    lastModified: new Date(updatedDec14.has(path) ? "2026-12-14" : updatedDec12.has(path) ? "2026-12-12" : updatedDec11.has(path) ? "2026-12-11" : updatedDec9.has(path) ? "2026-12-09" : updatedNov25.has(path) ? "2026-11-25" : updatedNov22.has(path) ? "2026-11-22" : updatedNov15.has(path) ? "2026-11-15" : updatedNov6.has(path) ? "2026-11-06" : updatedPaths.has(path) ? "2026-11-03" : "2026-11-01"),
     changeFrequency,
     priority,
   }));
