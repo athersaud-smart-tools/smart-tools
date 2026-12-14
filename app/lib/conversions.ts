@@ -625,7 +625,7 @@ export const pairs: PairDef[] = [
     useCase: "US recipes are written in cups and the rest of the world cooks with milliliter jugs and gram scales, so cups to mL is the first conversion on millions of kitchen counters every day.",
     mistake: "For dry ingredients the cup-to-mL answer is volume only: a cup of flour is 236.588 mL of space but typically about 120–125 g of weight. Do not read the mL result as grams except for water-like liquids.",
     faq: { q: "How many mL is half a cup?", a: "Half a US cup = 118.294 mL, usually rounded to 120 mL in adapted recipes. A quarter cup is 59.147 mL, close to 60 mL or 4 tablespoons." } },
-  { category: "volume", slug: "fluid-ounces-to-ml", from: "fluid-ounce-us", to: "milliliter", values: [1, 2, 3.3, 4, 6, 8, 12, 16, 20, 32], example: 12,
+  { category: "volume", slug: "fluid-ounces-to-ml", from: "fluid-ounce-us", to: "milliliter", values: [1, 1.7, 2, 3.3, 4, 6, 8, 12, 16, 20, 25, 30, 32, 1000], example: 12,
     useCase: "Drinks cans, coffee sizes, perfume bottles and US medicine doses are labeled in fluid ounces; milliliters are the world standard on the same shelves, so shoppers and travelers convert fl oz to mL to compare like with like.",
     mistake: "The US fluid ounce (29.574 mL) and the UK fluid ounce (28.413 mL) differ by about 4%; a US-labeled drink poured into UK measures will seem slightly generous. This page converts the US unit.",
     faq: { q: "Why is a 12 fl oz can listed as 355 mL?", a: "12 × 29.5735295625 = 354.88 mL, which labels round to 355 mL. The same rounding explains 16 fl oz = 473 mL on pint cans and cups." } },
