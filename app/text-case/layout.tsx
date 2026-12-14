@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
-const title = "Case Converter — Upper & Lower";
-const description = "Convert text between uppercase, lowercase, title case, and other common formats with the free SmartEdgeTools case converter.";
+const title = "Uppercase To Lowercase And Lowercase To Uppercase Converter";
+const description = "Convert uppercase to lowercase or lowercase to uppercase free, plus title case, sentence case, camelCase and more. Paste text and click any format to copy.";
 const canonical = "/text-case";
 
 export const metadata: Metadata = {
