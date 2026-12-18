@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { categories, tools } from "../lib/tools";
 import { RecentlyUsedTools } from "./RecentTools";
 
@@ -12,6 +12,8 @@ const homepageTools = tools;
 const homepageCategories = categories;
 
 
+const outsideService = new Set(["/ai-rewrite", "/currency-converter"]);
+
 const articles = [
   { href: "/blog/best-online-tools-2026", title: "Choosing an Online Tool for the Task", desc: "Compare tool workflows, data handling, and limitations before choosing." },
   { href: "/blog/how-online-calculators-save-time", title: "How Online Calculators Save Time", desc: "Learn how simple calculators can make everyday tasks easier." },
@@ -21,6 +23,20 @@ const articles = [
 export default function HomePage() {
   const [active, setActive] = useState("All");
   const [search, setSearch] = useState("");
+  const searchRef = useRef<HTMLInputElement>(null);
+
+  useEffect(() => {
+    const onKey = (event: KeyboardEvent) => {
+      const target = event.target as HTMLElement | null;
+      const typing = target && (target.tagName === "INPUT" || target.tagName === "TEXTAREA" || target.isContentEditable);
+      if ((event.key === "/" && !typing) || ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "k")) {
+        event.preventDefault();
+        searchRef.current?.focus();
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
 
   const filtered = useMemo(() => {
     const query = search.trim().toLowerCase();
@@ -46,9 +62,10 @@ export default function HomePage() {
           <div className="search-wrap">
             <span className="search-icon" aria-hidden="true">🔍</span>
             <input
+              ref={searchRef}
               aria-label="Search online tools"
               className="search-input"
-              placeholder="Search tools..."
+              placeholder="Search tools...  ( press / )"
               value={search}
               onChange={(e) => setSearch(e.target.value)}
             />
@@ -104,6 +121,7 @@ export default function HomePage() {
               <span className="tool-card-arrow" aria-hidden="true">↗</span>
               <h3>{tool.title}</h3>
               <p>{tool.desc}</p>
+              <span className="section-tag">{outsideService.has(tool.href) ? "Outside service" : "Runs locally"}</span>
             </Link>
           ))}
         </div>

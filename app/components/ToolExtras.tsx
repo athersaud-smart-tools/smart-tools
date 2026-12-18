@@ -38,10 +38,10 @@ export default function ToolExtras({ href }: { href: string }) {
       <JsonLd data={{ "@context": "https://schema.org", "@graph": graph }} />
       <p className="mx-auto mt-10 max-w-4xl px-6 leading-7 text-gray-700">{privacyNote}</p>
       {(relatedTools.length > 0 || guides.length > 0) && (
-        <nav aria-label="Related tools and guides" className="mx-auto my-10 max-w-4xl space-y-6 px-6 leading-7 text-gray-700">
+        <nav aria-label="Next step tools and related guides" className="mx-auto my-10 max-w-4xl space-y-6 px-6 leading-7 text-gray-700">
           {relatedTools.length > 0 && (
             <div>
-              <h2 className="text-xl font-semibold text-gray-900">Related tools</h2>
+              <h2 className="text-xl font-semibold text-gray-900">Next step tools</h2>
               <ul className="mt-2 space-y-1">
                 {relatedTools.map((item) => (
                   <li key={item.href}>

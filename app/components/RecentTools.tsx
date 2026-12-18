@@ -49,6 +49,7 @@ export function RecentlyUsedTools() {
             <span className="tool-card-arrow" aria-hidden="true">↗</span>
             <h3>{tool.title}</h3>
             <p>{tool.desc}</p>
+            <span className="section-tag">{tool.href === "/ai-rewrite" || tool.href === "/currency-converter" ? "Outside service" : "Runs locally"}</span>
           </Link>
         ))}
       </div>
