@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { categories, tools } from "../lib/tools";
+import { RecentlyUsedTools } from "./RecentTools";
 
 // Show every tool in the sitemap on the homepage, so navigation, search and
 // the sitemap agree. Hiding tools here previously made AI and Birth Chart
@@ -81,6 +82,8 @@ export default function HomePage() {
           <Link href="/json-formatter" className="tool-card"><div className="tool-icon-wrap" aria-hidden="true">{"{}"}</div><h3>Developer tools</h3><p>Format and validate JSON data directly in your browser.</p></Link>
         </div>
       </section>
+
+      <RecentlyUsedTools />
 
       <section className="section" aria-labelledby="all-tools-heading">
         <div className="section-header">
