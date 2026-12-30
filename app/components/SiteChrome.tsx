@@ -64,9 +64,12 @@ export function SiteFooter() {
           <Link href="/terms">Terms</Link>
         </nav>
         <p>© {new Date().getFullYear()} SmartEdgeTools. Free online tools for everyday tasks.</p>
-        <p><a href="https://www.saashub.com/smartedgetools?utm_source=badge&utm_campaign=badge&utm_content=smartedgetools&badge_variant=color&badge_kind=approved" target="_blank" rel="noopener noreferrer"><img src="https://cdn-b.saashub.com/img/badges/approved-color.png?v=1" alt="SmartEdgeTools badge" style={{ maxWidth: "150px" }} /></a></p>
-        <p><a href="https://peerpush.com/p/smartedgetools" target="_blank" rel="noopener noreferrer"><img src="https://peerpush.com/p/smartedgetools/badge.png" alt="SmartEdgeTools on PeerPush" width={230} /></a></p>
-        <p><a href="https://twelve.tools" target="_blank" rel="noopener noreferrer"><img src="https://twelve.tools/badge0-white.svg" alt="Featured on Twelve Tools" width={200} /></a></p>
+        <div style={{ display: "flex", flexWrap: "wrap", gap: "10px", alignItems: "center", justifyContent: "center" }}>
+          <a href="https://www.saashub.com/smartedgetools?utm_source=badge&utm_campaign=badge&utm_content=smartedgetools&badge_variant=color&badge_kind=approved" target="_blank" rel="noopener noreferrer"><img src="https://cdn-b.saashub.com/img/badges/approved-color.png?v=1" alt="SmartEdgeTools badge" style={{ height: "40px", width: "auto" }} /></a>
+          <a href="https://peerpush.com/p/smartedgetools" target="_blank" rel="noopener noreferrer"><img src="https://peerpush.com/p/smartedgetools/badge.png" alt="SmartEdgeTools on PeerPush" style={{ height: "40px", width: "auto" }} /></a>
+          <a href="https://twelve.tools" target="_blank" rel="noopener noreferrer"><img src="https://twelve.tools/badge0-white.svg" alt="Featured on Twelve Tools" style={{ height: "40px", width: "auto" }} /></a>
+          <a href="https://launchnest.io/p/smartedgetools" target="_blank"><img src="https://launchnest.io/badge/smartedgetools.svg?variant=featured" alt="SmartEdgeTools on LaunchNest" style={{ height: "40px", width: "auto" }} /></a>
+        </div>
       </div>
     </footer>
   );
