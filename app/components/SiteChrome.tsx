@@ -66,6 +66,7 @@ export function SiteFooter() {
         <p>© {new Date().getFullYear()} SmartEdgeTools. Free online tools for everyday tasks.</p>
         <p><a href="https://www.saashub.com/smartedgetools?utm_source=badge&utm_campaign=badge&utm_content=smartedgetools&badge_variant=color&badge_kind=approved" target="_blank" rel="noopener noreferrer"><img src="https://cdn-b.saashub.com/img/badges/approved-color.png?v=1" alt="SmartEdgeTools badge" style={{ maxWidth: "150px" }} /></a></p>
         <p><a href="https://peerpush.com/p/smartedgetools" target="_blank" rel="noopener noreferrer"><img src="https://peerpush.com/p/smartedgetools/badge.png" alt="SmartEdgeTools on PeerPush" width={230} /></a></p>
+        <p><a href="https://twelve.tools" target="_blank" rel="noopener noreferrer"><img src="https://twelve.tools/badge0-white.svg" alt="Featured on Twelve Tools" width={200} /></a></p>
       </div>
     </footer>
   );
