@@ -70,6 +70,7 @@ export function SiteFooter() {
           <a href="https://twelve.tools" target="_blank" rel="noopener noreferrer"><img src="https://twelve.tools/badge0-white.svg" alt="Featured on Twelve Tools" style={{ height: "40px", width: "auto" }} /></a>
           <a href="https://launchnest.io/p/smartedgetools" target="_blank"><img src="https://launchnest.io/badge/smartedgetools.svg?variant=featured" alt="SmartEdgeTools on LaunchNest" style={{ height: "40px", width: "auto" }} /></a>
           <a href="https://fazier.com/launches/smartedgetools" target="_blank"><img src="https://fazier.com/api/v1/smartedgetools/public/badges/launch_badges.svg?badge_type=launched&theme=light" alt="Launched on Fazier" style={{ height: "40px", width: "auto" }} /></a>
+          <a href="https://devhunt.org/tool/smartedgetools" target="_blank" title="smartedgetools on DevHunt"><img src="https://devhunt.org/badge/smartedgetools.svg" alt="smartedgetools - Featured on DevHunt" style={{ height: "40px", width: "auto" }} /></a>
         </div>
       </div>
     </footer>
