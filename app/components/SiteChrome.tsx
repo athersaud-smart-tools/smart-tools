@@ -69,6 +69,7 @@ export function SiteFooter() {
           <a href="https://peerpush.com/p/smartedgetools" target="_blank" rel="noopener noreferrer"><img src="https://peerpush.com/p/smartedgetools/badge.png" alt="SmartEdgeTools on PeerPush" style={{ height: "40px", width: "auto" }} /></a>
           <a href="https://twelve.tools" target="_blank" rel="noopener noreferrer"><img src="https://twelve.tools/badge0-white.svg" alt="Featured on Twelve Tools" style={{ height: "40px", width: "auto" }} /></a>
           <a href="https://launchnest.io/p/smartedgetools" target="_blank"><img src="https://launchnest.io/badge/smartedgetools.svg?variant=featured" alt="SmartEdgeTools on LaunchNest" style={{ height: "40px", width: "auto" }} /></a>
+          <a href="https://fazier.com" target="_blank"><img src="https://fazier.com/api/v1//public/badges/launch_badges.svg?badge_type=launched&theme=light" alt="Launched on Fazier" style={{ height: "40px", width: "auto" }} /></a>
         </div>
       </div>
     </footer>
