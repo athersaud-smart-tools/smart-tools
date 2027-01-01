@@ -195,6 +195,13 @@ export default async function PairPage({
         </div>
 
         <div>
+          <h3 className="text-lg font-semibold text-gray-900">Check the answer backwards</h3>
+          <p className="mt-1">
+            A conversion you cannot reverse is a conversion you should not trust yet. Take the example above, {formatNumber(exampleResult)} {to.symbol}, and convert it back: it returns {formatNumber(convertValue(categoryId, to.id, from.id, exampleResult))} {from.symbol}, the value you started with. If a rounded answer from another source does not reverse to your starting value within its rounding, that source used an approximate factor or a different unit with a similar name. For everyday use, round {formatNumber(exampleResult)} {to.symbol} to the precision your measuring tool can actually show; extra decimal places do not make a kitchen scale, tape measure or recipe more accurate.
+          </p>
+        </div>
+
+        <div>
           <h3 className="text-lg font-semibold text-gray-900">About the {from.name.toLowerCase()}</h3>
           <p className="mt-1">{from.definition}</p>
           <p className="mt-2">{from.usage}</p>

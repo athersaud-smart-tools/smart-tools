@@ -116,6 +116,7 @@ export default function ArticlePage() {
             for creating scannable codes.
           </p>
 
+          <h2 className="text-2xl font-semibold text-gray-900">A simple test before you trust one</h2><p>Open the tool, disconnect from the network after it loads, and try the task. A genuinely local tool keeps working; one that sends every keystroke to a server stops or warns. Then read its privacy wording for the exceptions. On this site most tools run locally, while the AI text tool and currency rates need an outside service, and those pages say so plainly. That distinction matters more than the word browser in the name.</p>
           <h2 className="text-2xl font-semibold text-gray-900">Conclusion</h2>
           <p>
             Browser-based tools are attractive because they reduce setup and make small tasks accessible
