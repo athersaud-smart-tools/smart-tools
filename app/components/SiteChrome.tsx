@@ -5,6 +5,7 @@ const links = [
   { href: "/blog", label: "Blog" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
+  { href: "/faq", label: "FAQ" },
 ];
 
 function BrandMark() {
@@ -55,13 +56,37 @@ export function SiteFooter() {
   return (
     <footer className="footer">
       <div className="footer-inner">
-        <nav className="footer-links" aria-label="Footer navigation">
-          <Link href="/">Tools</Link>
-          <Link href="/blog">Blog</Link>
-          <Link href="/about">About</Link>
-          <Link href="/contact">Contact</Link>
-          <a href="/privacy-policy">Privacy Policy</a>
-          <Link href="/terms">Terms</Link>
+        <nav aria-label="Footer navigation" style={{ display: "flex", flexWrap: "wrap", gap: "2.5rem", justifyContent: "center", textAlign: "left", marginBottom: "1rem" }}>
+          <div>
+            <p style={{ fontWeight: 700, marginBottom: "0.5rem" }}>Popular Tools</p>
+            <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "grid", gap: "0.35rem" }}>
+              <li><Link href="/tip-calculator">Tip Calculator</Link></li>
+              <li><Link href="/final-grade-calculator">Final Grade Calculator</Link></li>
+              <li><Link href="/mark-calculator">Mark Calculator</Link></li>
+              <li><Link href="/unit-converter">Unit Converter</Link></li>
+              <li><Link href="/pdf/merge">PDF Merge</Link></li>
+            </ul>
+          </div>
+          <div>
+            <p style={{ fontWeight: 700, marginBottom: "0.5rem" }}>Guides</p>
+            <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "grid", gap: "0.35rem" }}>
+              <li><Link href="/blog/how-to-calculate-tip">How To Calculate A Tip</Link></li>
+              <li><Link href="/blog/calculate-final-grade-needed">Final Grade Guide</Link></li>
+              <li><Link href="/blog/convert-common-units">Converting Common Units</Link></li>
+              <li><Link href="/blog">All Guides</Link></li>
+            </ul>
+          </div>
+          <div>
+            <p style={{ fontWeight: 700, marginBottom: "0.5rem" }}>Site</p>
+            <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "grid", gap: "0.35rem" }}>
+              <li><Link href="/">All Tools</Link></li>
+              <li><Link href="/about">About</Link></li>
+              <li><Link href="/faq">FAQ</Link></li>
+              <li><Link href="/contact">Contact</Link></li>
+              <li><a href="/privacy-policy">Privacy Policy</a></li>
+              <li><Link href="/terms">Terms</Link></li>
+            </ul>
+          </div>
         </nav>
         <p>© {new Date().getFullYear()} SmartEdgeTools. Free online tools for everyday tasks.</p>
         <div style={{ display: "flex", flexWrap: "wrap", gap: "10px", alignItems: "center", justifyContent: "center" }}>

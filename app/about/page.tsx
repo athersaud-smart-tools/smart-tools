@@ -121,6 +121,41 @@ export default function AboutPage() {
           </section>
 
           <section className="space-y-4">
+            <h2 className="text-2xl font-semibold text-gray-900">Editorial standards</h2>
+            <p className="leading-7">
+              Every guide on this site is written for SmartEdgeTools and checked against the tool it
+              describes. A guide must state the formula or method, show at least one worked example with
+              real numbers, and name the cases where the method does not apply. If an example on a page
+              and the tool itself ever disagree, that is treated as a defect to fix, not a difference of
+              opinion. Pages are reviewed when a tool changes, when a reader reports an error, and on a
+              rolling basis through the year; the most recent full review of tool explanations was
+              completed in January 2027.
+            </p>
+            <p className="leading-7">
+              Examples of the checks behind the numbers on this site: the Mark Calculator example of
+              432 out of 500 marks (86.40%) and the five-subject board example (410 out of 500, 82.00%)
+              are calculated by adding subjects before dividing, because averaging subject percentages
+              is only correct when every subject has the same total. The Mortgage Calculator example of
+              a $280,000 loan at 6.5% over 30 years ($1,769.79 a month before tax and insurance) is
+              verified against the standard amortization formula. Unit conversions use exact defined
+              factors, such as 1 inch = 2.54 centimeters and 1 US fluid ounce = 29.5735 milliliters,
+              and temperature conversions include the zero-point shift that a simple scale factor misses.
+            </p>
+          </section>
+
+          <section className="space-y-4">
+            <h2 className="text-2xl font-semibold text-gray-900">What this site does not do</h2>
+            <p className="leading-7">
+              SmartEdgeTools does not sell accounts, does not require sign-up, and does not upload the
+              files or text you process with its local tools. It does not present estimates as quotes:
+              loan, mortgage, currency, and BMI results are labeled with what they exclude. It does not
+              publish a tool page without an explanation of how the result is produced, and it does not
+              add pages simply to target a search phrase when an existing page already answers the
+              question. Where a tool depends on an outside service, the page says so before you use it.
+            </p>
+          </section>
+
+          <section className="space-y-4">
             <h2 className="text-2xl font-semibold text-gray-900">Important limitations</h2>
             <p className="leading-7">
               SmartEdgeTools provides general-purpose tools and information. Results from financial,

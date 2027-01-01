@@ -15,9 +15,9 @@ const homepageCategories = categories;
 const outsideService = new Set(["/ai-rewrite", "/currency-converter"]);
 
 const articles = [
-  { href: "/blog/best-online-tools-2026", title: "Choosing an Online Tool for the Task", desc: "Compare tool workflows, data handling, and limitations before choosing." },
-  { href: "/blog/how-online-calculators-save-time", title: "How Online Calculators Save Time", desc: "Learn how simple calculators can make everyday tasks easier." },
-  { href: "/blog/best-free-image-tools", title: "Choosing the Right Image Tool", desc: "When to resize, compress, choose a color, or create a QR code." },
+  { href: "/blog/how-to-calculate-tip", title: "How To Calculate A Tip", desc: "Worked example: 18% of an $86.40 bill is $15.55, split four ways at $25.49 each, with the pre-tax and post-tax choice explained." },
+  { href: "/blog/calculate-final-grade-needed", title: "What Grade Do You Need On The Final?", desc: "Work backward from your current grade and the final exam weight, including the case where the target is no longer reachable." },
+  { href: "/blog/convert-common-units", title: "Converting Common Units Without Mistakes", desc: "Exact factors, the temperature zero-point trap, and why US cups and fluid ounces differ from metric measures." },
 ];
 
 export default function HomePage() {
@@ -148,12 +148,12 @@ export default function HomePage() {
       </section>
 
       <section className="section" style={{ maxWidth: "900px" }}>
-        <h2 className="section-title">Why use SmartEdgeTools?</h2>
+        <h2 className="section-title">How each tool is checked</h2>
         <div style={{ marginTop: "1rem", display: "grid", gap: "1rem" }}>
-          <p style={{ color: "var(--ink2)", lineHeight: 1.8 }}><strong>Easy to use:</strong> Each tool is designed around a clear task, so you can get started without learning complicated software.</p>
-          <p style={{ color: "var(--ink2)", lineHeight: 1.8 }}><strong>Browser based:</strong> Many tasks can be completed directly in your browser without installing a desktop program.</p>
-          <p style={{ color: "var(--ink2)", lineHeight: 1.8 }}><strong>Useful across devices:</strong> The website is designed for desktop, tablet, and mobile screens.</p>
-          <p style={{ color: "var(--ink2)", lineHeight: 1.8 }}><strong>Practical information:</strong> Our blog provides guides that explain common calculations, conversions, image tasks, and online-tool workflows.</p>
+          <p style={{ color: "var(--ink2)", lineHeight: 1.8 }}><strong>Formula first:</strong> Every calculator page states the formula it uses and shows a worked example you can verify by hand, such as 432 out of 500 marks equaling 86.40% on the <Link href="/mark-calculator" style={{ color: "var(--accent)", textDecoration: "underline" }}>Mark Calculator</Link>, or a $280,000 loan at 6.5% over 30 years costing $1,769.79 a month before tax and insurance on the <Link href="/mortgage-calculator" style={{ color: "var(--accent)", textDecoration: "underline" }}>Mortgage Calculator</Link>.</p>
+          <p style={{ color: "var(--ink2)", lineHeight: 1.8 }}><strong>Limits stated on the page:</strong> BMI is labeled a screening measure, not a diagnosis. Loan and mortgage figures are estimates that exclude fees. The random number and password tools state plainly that they have not been independently audited and should not be used for official drawings or as a replacement for a password manager.</p>
+          <p style={{ color: "var(--ink2)", lineHeight: 1.8 }}><strong>Privacy labeled per tool:</strong> Tools marked “Runs locally” process your input in your browser. The two marked “Outside service” are the AI Text Improver, which sends submitted text to an external AI service, and the Currency Converter, which requests exchange rates. No tool requires an account.</p>
+          <p style={{ color: "var(--ink2)", lineHeight: 1.8 }}><strong>Corrections welcome:</strong> If a result, example, or explanation looks wrong, email <a href="mailto:support@smartedgetools.com" style={{ color: "var(--accent)", textDecoration: "underline" }}>support@smartedgetools.com</a> with the page address and what you entered. The <Link href="/about" style={{ color: "var(--accent)", textDecoration: "underline" }}>About page</Link> explains how tools are tested and corrected.</p>
         </div>
       </section>
 

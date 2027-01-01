@@ -68,6 +68,22 @@ export default function ContactPage() {
           </section>
 
           <section className="space-y-4">
+            <h2 className="text-2xl font-semibold text-gray-900">Corrections to guides and examples</h2>
+            <p className="leading-7">
+              If a worked example, formula, or explanation on a tool page or guide is wrong or unclear,
+              email the page address, the sentence or result in question, and the value you expected.
+              Corrections are checked against the tool itself: if the page text and the tool disagree,
+              one of them is fixed so they match, and the corrected page is republished. Reports about
+              accessibility problems, such as text that is hard to read or a control that cannot be
+              reached by keyboard, are handled the same way.
+            </p>
+            <p className="leading-7">
+              Please do not email passwords, identity documents, or other sensitive personal information.
+              A correction report only needs the page, the input values, and the result you saw.
+            </p>
+          </section>
+
+          <section className="space-y-4">
             <h2 className="text-2xl font-semibold text-gray-900">Other useful pages</h2>
             <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <Link href="/about" className="font-medium text-blue-600 hover:underline">About SmartEdgeTools →</Link>
