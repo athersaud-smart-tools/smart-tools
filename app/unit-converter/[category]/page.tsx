@@ -26,7 +26,7 @@ export async function generateMetadata({
   const data = getCategory(category);
   if (!data) return {};
   const title = `${data.name} Converter — All ${data.name} Conversions`;
-  const description = `Convert ${data.name.toLowerCase()} units with exact factors: pick a pair for an instant converter with formula, conversion table and examples. Free, no sign-up.`;
+  const description = `Convert ${data.name.toLowerCase()} units with exact factors, instant converter, formula, table and examples. Free, no sign-up.`;
   const canonical = `/unit-converter/${data.id}`;
   return {
     title,

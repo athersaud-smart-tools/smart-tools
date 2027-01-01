@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
-const title = "Mortgage Calculator — Monthly Payment & Total Interest";
-const description = "Estimate a monthly mortgage payment from home price, down payment, rate, and term, with property tax and insurance included. Formula and worked examples explained.";
+const title = "Mortgage Calculator: Monthly Payment And Interest";
+const description = "Estimate monthly mortgage payment from home price, down payment, rate and term, with tax and insurance. Formula and examples included.";
 const canonical = "/mortgage-calculator";
 
 export const metadata: Metadata = {
