@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 const title = "Mark Calculator — Exam Percentage & Grade";
-const description = "Turn exam marks into a percentage and a grade: enter the marks you scored and the total marks, get your percentage, grade, and marks lost — with worked examples for board exams.";
+const description = "Turn exam marks into percentage and grade. Enter marks scored and total marks, see marks lost, with board exam worked examples.";
 const canonical = "/mark-calculator";
 
 export const metadata: Metadata = {
