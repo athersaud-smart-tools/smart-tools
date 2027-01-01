@@ -74,7 +74,7 @@ export default function HomePage() {
       </header>
 
       <div className="stats-bar" aria-label="SmartEdgeTools highlights">
-          <div className="stat-item"><div className="stat-num">{tools.length}</div><div className="stat-label">Useful tools</div></div>
+          <div className="stat-item"><div className="stat-num">No signup</div><div className="stat-label">Start instantly</div></div>
         <div className="stat-item"><div className="stat-num">Free</div><div className="stat-label">To use</div></div>
         <div className="stat-item"><div className="stat-num">No app</div><div className="stat-label">Browser access</div></div>
       </div>
