@@ -136,6 +136,7 @@ export default function ArticlePage() {
             {" "}at about 70% quality and compare the before-and-after sizes the tool displays before downloading.
           </p>
 
+          <h2 className="text-2xl font-semibold text-gray-900">A worked choice: one student evening</h2><p>A student checking a final grade, converting a recipe amount and merging assignment pages does not need three accounts or three apps. The grade question needs a calculator that shows the formula, the recipe needs an exact conversion factor, and the PDF job needs a tool that keeps files in the browser. Choosing by task, privacy and verifiable output beats choosing by a long feature list. If a tool cannot show how it got the answer, treat its result as a draft, not a decision.</p>
           <h2 className="text-2xl font-semibold text-gray-900">Final takeaway</h2>
           <p>
             Free online tools are most useful when they solve one clear problem well. Instead of looking

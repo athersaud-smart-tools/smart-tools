@@ -138,6 +138,7 @@ export default function ArticlePage() {
             rebuilding the formula each time.
           </p>
 
+          <h2 className="text-2xl font-semibold text-gray-900">Where the saved minutes really come from</h2><p>The saving is rarely the arithmetic itself. It is avoiding the second and third attempt: retyping a percentage, checking whether tax was included, or discovering a date count included both endpoints. A calculator that labels every input and repeats the formula removes those retries. Time yourself on five routine checks, once by hand and once with labelled inputs, and count corrections as well as seconds. That is the honest comparison.</p>
           <h2 className="text-2xl font-semibold text-gray-900">Conclusion</h2>
           <p>
             Online calculators are useful because they turn repetitive formulas into simple workflows.
