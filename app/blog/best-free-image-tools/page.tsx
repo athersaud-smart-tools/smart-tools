@@ -20,7 +20,7 @@ export default function ArticlePage() {
             You often do not need a full image editor for a simple resize, compression job, color check,
             or QR code. The right focused tool can be faster and easier to use.
           </p>
-          <p className="mt-3 text-sm text-gray-500">By Ather Saud · Updated on November 1, 2026</p>
+          <p className="mt-3 text-sm text-gray-500">By Ather Saud · Updated on January 1, 2027</p>
         </header>
 
         <div className="mt-10 space-y-7 leading-8">
@@ -128,6 +128,27 @@ export default function ArticlePage() {
             confidential, or sensitive information. Check how the particular service processes uploads.
             For tools that work locally in the browser, keeping the original file on your device can be
             an important advantage.
+          </p>
+
+          <h2 className="text-2xl font-semibold text-gray-900">A worked example: one photo, three jobs</h2>
+          <p>
+            Take a 4000 × 3000 pixel phone photo that needs to appear in a blog post 1200 pixels wide.
+            Resizing first is the biggest saving: 1200 × 900 keeps the 4:3 proportions and discards
+            about 91% of the pixels, because pixel count falls with the square of the scale — going to
+            30% of the width and height leaves 9% of the pixels. Compressing after resizing then works
+            on a much smaller image, so a quality setting around 75–85% usually removes far more file
+            size than the same setting applied to the full-size original, with less visible damage at
+            the size readers will actually see.
+          </p>
+          <p>
+            Order matters for the other direction too. If the same photo must be printed, do not resize
+            it down at all: print quality is measured in pixels per inch, so a 1200-pixel image printed
+            6 inches wide gives 200 pixels per inch, while the 4000-pixel original gives about 667.
+            Resize for screens, keep the original for print, and compress last in both cases. The
+            <Link href="/image/resize" className="text-blue-600 hover:underline"> Image Resizer</Link> and
+            <Link href="/image/compress" className="text-blue-600 hover:underline"> Image Compressor</Link>
+            run in your browser, and the compressor shows the original and output sizes side by side so
+            you can check the saving instead of assuming it.
           </p>
 
           <h2 className="text-2xl font-semibold text-gray-900">Conclusion</h2>

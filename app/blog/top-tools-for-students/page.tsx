@@ -20,7 +20,7 @@ export default function ArticlePage() {
             The most useful study tools are the ones that remove small pieces of repetitive work without
             replacing the student&apos;s own thinking.
           </p>
-          <p className="mt-3 text-sm text-gray-500">By Ather Saud · Updated on November 1, 2026</p>
+          <p className="mt-3 text-sm text-gray-500">By Ather Saud · Updated on January 1, 2027</p>
         </header>
 
         <div className="mt-10 space-y-7 leading-8">
@@ -91,6 +91,28 @@ export default function ArticlePage() {
           <p>
             For example, if an assignment has a 750-word limit, draft the answer first, use the
             <Link href="/word-counter" className="text-blue-600 hover:underline"> Word Counter</Link> to spot how close you are to the limit, and edit for clarity instead of deleting useful context at random. If your notes arrive as separate PDFs, combine them only after checking their order and keeping the source files. Before submitting, confirm that the course permits the calculator or AI assistance you used.
+          </p>
+
+          <h2 className="text-2xl font-semibold text-gray-900">A worked example: planning around a final exam</h2>
+          <p>
+            Suppose your current course grade is 78% and the final exam is worth 40% of the total, so
+            the work already done counts for 60%. To finish with 85% overall you need
+            (85 − 78 × 0.6) ÷ 0.4 = (85 − 46.8) ÷ 0.4 = 95.5% on the final. That single number changes
+            how you study: 95.5% is possible but leaves almost no room for a bad section, so the
+            sensible plan is to protect the topics you already know and spend remaining time on the
+            highest-weight weak topic, rather than rereading everything evenly. The
+            <Link href="/final-grade-calculator" className="text-blue-600 hover:underline"> Final Grade Calculator</Link>
+            does this arithmetic for any current grade, target, and exam weight, and the
+            <Link href="/blog/calculate-final-grade-needed" className="text-blue-600 hover:underline"> final grade guide</Link>
+            explains the case where the target is no longer reachable at all.
+          </p>
+          <p>
+            The same checking habit applies to marks. Five subjects scored 78, 85, 92, 67 and 88 out of
+            100 give 410 out of 500, which is 82.00% — calculated by adding the subjects first, as the
+            <Link href="/mark-calculator" className="text-blue-600 hover:underline"> Mark Calculator</Link>
+            explains. Averaging the five percentages happens to give the same answer here only because
+            every subject has the same total; when totals differ, adding first is the method that stays
+            correct.
           </p>
 
           <h2 className="text-2xl font-semibold text-gray-900">Conclusion</h2>

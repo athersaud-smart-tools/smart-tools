@@ -13,6 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "", changeFrequency: "weekly", priority: 1.0 },
     { path: "/about", changeFrequency: "monthly", priority: 0.7 },
     { path: "/contact", changeFrequency: "monthly", priority: 0.6 },
+    { path: "/faq", changeFrequency: "monthly", priority: 0.6 },
     { path: "/privacy-policy", changeFrequency: "yearly", priority: 0.4 },
     { path: "/terms", changeFrequency: "yearly", priority: 0.4 },
 
@@ -135,9 +136,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // 2026-12-14: days calculator embedded in its guide; text case title clarified for both conversion directions.
   const updatedDec14 = new Set(["/blog/how-many-days-between-two-dates", "/days-between-dates", "/text-case"]);
 
+  // 2027-01-01: AdSense quality batch: homepage checking method, About
+  // editorial standards, Contact corrections, deeper notes on five tool
+  // guides, worked examples in two blog guides.
+  const updatedJan1 = new Set(["", "/faq", "/about", "/contact", "/color-picker", "/random-number", "/qr-code", "/text-case", "/stopwatch", "/blog/top-tools-for-students", "/blog/best-free-image-tools"]);
+
   const base = routes.map(({ path, changeFrequency, priority }) => ({
     url: `${siteUrl}${path}`,
-    lastModified: new Date(updatedDec14.has(path) ? "2026-12-14" : updatedDec12.has(path) ? "2026-12-12" : updatedDec11.has(path) ? "2026-12-11" : updatedDec9.has(path) ? "2026-12-09" : updatedNov25.has(path) ? "2026-11-25" : updatedNov22.has(path) ? "2026-11-22" : updatedNov15.has(path) ? "2026-11-15" : updatedNov6.has(path) ? "2026-11-06" : updatedPaths.has(path) ? "2026-11-03" : "2026-11-01"),
+    lastModified: new Date(updatedJan1.has(path) ? "2027-01-01" : updatedDec14.has(path) ? "2026-12-14" : updatedDec12.has(path) ? "2026-12-12" : updatedDec11.has(path) ? "2026-12-11" : updatedDec9.has(path) ? "2026-12-09" : updatedNov25.has(path) ? "2026-11-25" : updatedNov22.has(path) ? "2026-11-22" : updatedNov15.has(path) ? "2026-11-15" : updatedNov6.has(path) ? "2026-11-06" : updatedPaths.has(path) ? "2026-11-03" : "2026-11-01"),
     changeFrequency,
     priority,
   }));
