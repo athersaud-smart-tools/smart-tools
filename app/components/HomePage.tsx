@@ -105,7 +105,6 @@ export default function HomePage() {
       <section className="section" aria-labelledby="all-tools-heading">
         <div className="section-header">
           <h2 id="all-tools-heading" className="section-title">Explore all tools</h2>
-          <span className="section-tag">{filtered.length} available</span>
         </div>
         <div className="category-pills" aria-label="Tool categories">
           {homepageCategories.map((cat) => (
@@ -154,6 +153,15 @@ export default function HomePage() {
           <p style={{ color: "var(--ink2)", lineHeight: 1.8 }}><strong>Limits stated on the page:</strong> BMI is labeled a screening measure, not a diagnosis. Loan and mortgage figures are estimates that exclude fees. The random number and password tools state plainly that they have not been independently audited and should not be used for official drawings or as a replacement for a password manager.</p>
           <p style={{ color: "var(--ink2)", lineHeight: 1.8 }}><strong>Privacy labeled per tool:</strong> Tools marked “Runs locally” process your input in your browser. The two marked “Outside service” are the AI Text Improver, which sends submitted text to an external AI service, and the Currency Converter, which requests exchange rates. No tool requires an account.</p>
           <p style={{ color: "var(--ink2)", lineHeight: 1.8 }}><strong>Corrections welcome:</strong> If a result, example, or explanation looks wrong, email <a href="mailto:support@smartedgetools.com" style={{ color: "var(--accent)", textDecoration: "underline" }}>support@smartedgetools.com</a> with the page address and what you entered. The <Link href="/about" style={{ color: "var(--accent)", textDecoration: "underline" }}>About page</Link> explains how tools are tested and corrected.</p>
+        </div>
+      </section>
+
+      <section className="section" style={{ maxWidth: "900px" }} aria-labelledby="why-smartedgetools-heading">
+        <h2 id="why-smartedgetools-heading" className="section-title">Why SmartEdgeTools</h2>
+        <div style={{ marginTop: "1rem", display: "grid", gap: "1rem" }}>
+          <p style={{ color: "var(--ink2)", lineHeight: 1.8 }}><strong>What “Runs locally” means, and how to check it:</strong> For a tool with that label, the calculation or file work happens in the page already loaded in your browser, and the numbers, text, or files you enter are not uploaded to SmartEdgeTools to produce the result. You can test the claim yourself: load the tool, turn on airplane mode or disconnect from the network, then run it again. A local calculator, converter, text tool, image tool, or PDF merge still works offline once loaded. The two exceptions are labeled “Outside service” on their cards: the AI Text Improver sends the text you submit to an external AI service, and the Currency Converter requests current exchange rates, so neither works fully offline and you should not paste passwords or private documents into the AI tool. Normal website requests still happen when any page loads, and analytics and advertising are covered separately in the <Link href="/privacy-policy" style={{ color: "var(--accent)", textDecoration: "underline" }}>Privacy Policy</Link>.</p>
+          <p style={{ color: "var(--ink2)", lineHeight: 1.8 }}><strong>How the site is funded:</strong> SmartEdgeTools is free to use, with no paid tier, trial, or account, and it is supported by advertising. That is the trade, stated plainly: ads may appear on pages so the tools can stay free, and no tool result is sold or held behind a paywall. If a page ever contains an affiliate link, that page will disclose it and the link will be marked as sponsored.</p>
+          <p style={{ color: "var(--ink2)", lineHeight: 1.8 }}><strong>How to compare fairly, including against us:</strong> Judge any free tool site, this one included, on things you can verify rather than claims: does the page show its formula and a worked example you can check by hand, does it state what the result excludes, is the privacy label specific about what leaves your device, is there a named owner and a working corrections contact, and does it work without an account when the task does not need one. Choose a different service when you need something SmartEdgeTools does not offer, such as saved accounts or history, an API, team collaboration, certified or audited calculations, official drawings, or regulated financial, medical, or legal advice. For an everyday calculation you want to verify quickly, with the method and limits on the page, that is the job this site is built for.</p>
         </div>
       </section>
 
