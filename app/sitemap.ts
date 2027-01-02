@@ -143,7 +143,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const base = routes.map(({ path, changeFrequency, priority }) => ({
     url: `${siteUrl}${path}`,
-    lastModified: new Date(updatedJan1.has(path) ? "2027-01-01" : updatedDec14.has(path) ? "2026-12-14" : updatedDec12.has(path) ? "2026-12-12" : updatedDec11.has(path) ? "2026-12-11" : updatedDec9.has(path) ? "2026-12-09" : updatedNov25.has(path) ? "2026-11-25" : updatedNov22.has(path) ? "2026-11-22" : updatedNov15.has(path) ? "2026-11-15" : updatedNov6.has(path) ? "2026-11-06" : updatedPaths.has(path) ? "2026-11-03" : "2026-11-01"),
+    lastModified: new Date(path === "" ? "2027-01-02" : updatedJan1.has(path) ? "2027-01-01" : updatedDec14.has(path) ? "2026-12-14" : updatedDec12.has(path) ? "2026-12-12" : updatedDec11.has(path) ? "2026-12-11" : updatedDec9.has(path) ? "2026-12-09" : updatedNov25.has(path) ? "2026-11-25" : updatedNov22.has(path) ? "2026-11-22" : updatedNov15.has(path) ? "2026-11-15" : updatedNov6.has(path) ? "2026-11-06" : updatedPaths.has(path) ? "2026-11-03" : "2026-11-01"),
     changeFrequency,
     priority,
   }));
